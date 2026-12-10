@@ -1,5 +1,6 @@
 /* =========================================================================
-   ICE CORP — SHARED BILINGUAL ENGINE, NAVIGATION, FOOTER, LEDGER & MODALS
+   ICE.CORP — SHARED BILINGUAL ENGINE, TOPBAR, HEADER, FOOTER, LEDGER & MODALS
+   Visual key synchronized with https://ice.or.id/ & ICE.CORP logo identity
    ========================================================================= */
 (function (global) {
   'use strict';
@@ -28,7 +29,9 @@
 
   const SHARED_I18N = {
     id: {
-      brand_sub: 'JAKARTA — HUB EKOSISTEM',
+      brand_sub: 'JAKARTA · EKOSISTEM ICE',
+      topbar_hours: 'Senin – Jumat: 09.00 – 17.00 WIB',
+      nav_home: 'Beranda',
       nav_ecosystem: 'Ekosistem',
       nav_modules: 'Modul',
       nav_agency: 'Agensi Digital',
@@ -38,8 +41,10 @@
       mega_title: 'DIREKTORI EKOSISTEM ICE (09 DOMAIN AKTIF)',
       mega_view_all: 'Lihat Semua',
       mega_open_hub: 'Buka Hub',
-      footer_dir_title: 'DIREKTORI DOMAIN EKOSISTEM (09)',
+      footer_tagline: 'Hub penghubung komersial & agensi digital di bawah naungan International Creatives Exchange (ICE) Indonesia.',
       footer_mod_title: 'MODUL LAYANAN ICE CORP',
+      footer_dir_title: 'EKOSISTEM ICE (09 DOMAIN)',
+      footer_contact_title: 'HUBUNGI KAMI',
       footer_internal_btn: 'Portal Internal (Simulasi Komisi 35/30/35)',
       ledger_eyebrow: 'PORTAL INTERNAL KEUANGAN ICE CORP',
       ledger_title: 'Simulasi & Buku Besar Komisi (35 / 30 / 35)',
@@ -73,7 +78,9 @@
       visit_live: 'Kunjungi Situs Aktif'
     },
     en: {
-      brand_sub: 'JAKARTA — ECOSYSTEM HUB',
+      brand_sub: 'JAKARTA · ICE ECOSYSTEM',
+      topbar_hours: 'Mon – Fri: 09:00 – 17:00 WIB',
+      nav_home: 'Home',
       nav_ecosystem: 'Ecosystem',
       nav_modules: 'Modules',
       nav_agency: 'Digital Agency',
@@ -83,8 +90,10 @@
       mega_title: 'LIVE ICE ECOSYSTEM DIRECTORY (09 DOMAINS)',
       mega_view_all: 'View All',
       mega_open_hub: 'Open Hub',
-      footer_dir_title: 'LIVE ECOSYSTEM DIRECTORY (09)',
+      footer_tagline: 'Commercial hub & digital engineering studio uniting all platforms under International Creatives Exchange (ICE).',
       footer_mod_title: 'ICE CORP SERVICE MODULES',
+      footer_dir_title: 'ICE ECOSYSTEM (09 DOMAINS)',
+      footer_contact_title: 'CONTACT US',
       footer_internal_btn: 'Internal Portal (35/30/35 Commission Ledger)',
       ledger_eyebrow: 'ICE CORP INTERNAL FINANCE PORTAL',
       ledger_title: 'Commission Simulator & Ledger (35 / 30 / 35)',
@@ -123,7 +132,7 @@
   try {
     const saved = localStorage.getItem(LANG_KEY);
     if (saved === 'id' || saved === 'en') currentLang = saved;
-  } catch (e) {}
+  } catch (e) { }
 
   let pageConfig = { activeNav: 'home', onLangChange: null };
   let ledgerInputVal = 15000000;
@@ -137,12 +146,12 @@
         const parsed = JSON.parse(raw);
         if (Array.isArray(parsed) && parsed.length) return parsed;
       }
-    } catch (e) {}
+    } catch (e) { }
     return DEFAULT_LEDGER_DEALS.slice();
   }
 
   function saveLedgerDeals() {
-    try { localStorage.setItem(LEDGER_KEY, JSON.stringify(ledgerDeals)); } catch (e) {}
+    try { localStorage.setItem(LEDGER_KEY, JSON.stringify(ledgerDeals)); } catch (e) { }
   }
 
   function st(key) {
@@ -166,8 +175,54 @@
       .replace(/"/g, '&quot;');
   }
 
+  function socialLinksMarkup() {
+    return `
+      <a href="https://ice.or.id" target="_blank" rel="noopener noreferrer" class="topbar-social-link" aria-label="ICE Organization Website">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M2 8h12M8 2a9 9 0 0 1 0 12M8 2a9 9 0 0 0 0 12"/></svg>
+      </a>
+      <a href="https://wa.me/${WA_PHONE}" target="_blank" rel="noopener noreferrer" class="topbar-social-link" aria-label="WhatsApp ICE Corp">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13.5 7.8a5.5 5.5 0 0 1-8.1 4.8L2.5 13.5l.9-2.8a5.5 5.5 0 1 1 10.1-2.9Z"/></svg>
+      </a>
+      <a href="mailto:contact@ice.or.id" class="topbar-social-link" aria-label="Email ICE Corp">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3.5" width="12" height="9" rx="1.5"/><path d="m2.5 4.5 5.5 4 5.5-4"/></svg>
+      </a>
+    `;
+  }
+
   function injectChrome() {
     if (document.getElementById('ice-shared-header')) return;
+
+    const topbar = document.createElement('div');
+    topbar.id = 'ice-shared-topbar';
+    topbar.className = 'site-topbar';
+    topbar.innerHTML = `
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <a href="https://wa.me/${WA_PHONE}" target="_blank" rel="noopener noreferrer" class="topbar-item topbar-link">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13.5 7.8a5.5 5.5 0 0 1-8.1 4.8L2.5 13.5l.9-2.8a5.5 5.5 0 1 1 10.1-2.9Z"/></svg>
+            <span>WhatsApp: +62 857-1804-1993</span>
+          </a>
+          <span class="topbar-item topbar-hours">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6"/><path d="M8 4.8V8l2.2 1.4"/></svg>
+            <span data-shared-i18n="topbar_hours">${st('topbar_hours')}</span>
+          </span>
+        </div>
+
+        <div class="topbar-right">
+          <div class="topbar-lang-wrap" role="group" aria-label="Language Switcher">
+            <span class="topbar-item" style="gap: 5px;">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M2 8h12M8 2a9 9 0 0 1 0 12M8 2a9 9 0 0 0 0 12"/></svg>
+            </span>
+            <button type="button" class="topbar-lang-btn ${currentLang === 'id' ? 'active' : ''}" data-lang-switch="id">ID</button>
+            <span style="opacity: 0.35;">|</span>
+            <button type="button" class="topbar-lang-btn ${currentLang === 'en' ? 'active' : ''}" data-lang-switch="en">EN</button>
+          </div>
+          <div class="topbar-socials">
+            ${socialLinksMarkup()}
+          </div>
+        </div>
+      </div>
+    `;
 
     const header = document.createElement('header');
     header.id = 'ice-shared-header';
@@ -175,8 +230,11 @@
     header.innerHTML = `
       <div class="container header-inner">
         <a href="index.html" class="brand-mark">
-          <span class="brand-title">ICE CORP</span>
-          <span class="brand-sub" data-shared-i18n="brand_sub">${st('brand_sub')}</span>
+          <img src="assets/img/ice-corp-mark.png" alt="ICE.CORP Logo" class="brand-logo-mark" width="47" height="36" />
+          <span class="brand-text-col">
+            <span class="brand-title">ICE<span class="brand-dot">.</span>CORP</span>
+            <span class="brand-sub" data-shared-i18n="brand_sub">${st('brand_sub')}</span>
+          </span>
         </a>
 
         <nav class="desktop-nav" aria-label="Main Navigation">
@@ -188,7 +246,7 @@
             <div class="mega-dropdown" id="eco-mega-menu">
               <div class="mega-header">
                 <span data-shared-i18n="mega_title">${st('mega_title')}</span>
-                <a href="index.html#ecosystem" style="color: var(--crimson); font-weight: 600;" data-shared-i18n="mega_view_all">${st('mega_view_all')}</a>
+                <a href="index.html#ecosystem" style="color: var(--brand-teal); font-weight: 700;" data-shared-i18n="mega_view_all">${st('mega_view_all')}</a>
               </div>
               <div class="mega-grid" id="mega-menu-grid"></div>
             </div>
@@ -202,12 +260,12 @@
         </nav>
 
         <div class="header-controls">
-          <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <div class="lang-toggle-mobile" role="group" aria-label="Mobile Language Switcher">
             <button type="button" class="lang-btn ${currentLang === 'id' ? 'active' : ''}" data-lang-switch="id">ID</button>
             <button type="button" class="lang-btn ${currentLang === 'en' ? 'active' : ''}" data-lang-switch="en">EN</button>
           </div>
 
-          <a href="index.html#onboarding" class="btn btn-ink btn-sm header-cta-desktop">
+          <a href="index.html#onboarding" class="btn btn-pill-brand header-cta-desktop">
             <span data-shared-i18n="nav_cta">${st('nav_cta')}</span>
             <svg class="icon" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
           </a>
@@ -229,44 +287,69 @@
           <a href="atta-ul-karim.html"><span>Atta Ul Karim</span><span>→</span></a>
           <a href="index.html#agency"><span data-shared-i18n="nav_agency">${st('nav_agency')}</span><span>→</span></a>
         </div>
-        <a href="index.html#onboarding" class="btn btn-ink" style="width: 100%;">
+        <a href="index.html#onboarding" class="btn btn-brand" style="width: 100%;">
           <span data-shared-i18n="nav_cta">${st('nav_cta')}</span>
           <svg class="icon" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </a>
       </div>
     `;
+
     document.body.prepend(header);
+    document.body.prepend(topbar);
 
     const footer = document.createElement('footer');
     footer.id = 'ice-shared-footer';
     footer.className = 'site-footer';
     footer.innerHTML = `
       <div class="container">
-        <div class="footer-top">
+        <div class="footer-grid">
           <div>
-            <div style="font-size: 16px; font-weight: 700; letter-spacing: 0.16em; margin-bottom: 14px;">ICE CORP</div>
-            <p style="font-size: 13px; color: var(--ink-on-dark-muted); line-height: 1.7; max-width: 360px; margin-bottom: 16px;">
-              Jl. RS. Fatmawati Raya No.28 AA 1, Lt. 2<br />
-              Kec. Cilandak, Kota Jakarta Selatan<br />
-              DKI Jakarta 12420, Indonesia
-            </p>
-            <div class="mono" style="font-size: 12px; display: flex; flex-direction: column; gap: 6px;">
-              <a href="mailto:contact@ice.or.id">contact@ice.or.id</a>
-              <a href="https://wa.me/${WA_PHONE}" target="_blank" rel="noopener noreferrer">+62 857-1804-1993</a>
+            <a href="index.html" class="footer-logo-plaque" aria-label="ICE.CORP Home">
+              <img src="assets/img/ice-corp-logo.png" alt="ICE.CORP Logo" width="112" height="105" loading="lazy" />
+            </a>
+            <p class="footer-tagline" data-shared-i18n="footer_tagline">${st('footer_tagline')}</p>
+            <div class="topbar-socials">
+              ${socialLinksMarkup()}
             </div>
           </div>
 
           <div>
-            <div class="mono" style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-on-dark-muted); margin-bottom: 12px;" data-shared-i18n="footer_mod_title">${st('footer_mod_title')}</div>
-            <div class="footer-domains" id="footer-modules-grid" style="margin-bottom: 24px;"></div>
+            <div class="footer-col-title" data-shared-i18n="footer_mod_title">${st('footer_mod_title')}</div>
+            <div class="footer-links" id="footer-modules-grid"></div>
+          </div>
 
-            <div class="mono" style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-on-dark-muted); margin-bottom: 12px;" data-shared-i18n="footer_dir_title">${st('footer_dir_title')}</div>
+          <div>
+            <div class="footer-col-title" data-shared-i18n="footer_dir_title">${st('footer_dir_title')}</div>
             <div class="footer-domains" id="footer-domains-grid"></div>
           </div>
-        </div>
 
-        <div class="footer-bottom">
-          <span>&copy; 2026 ICE CORP · INTERNATIONAL CREATIVES EXCHANGE</span>
+          <div>
+            <div class="footer-col-title" data-shared-i18n="footer_contact_title">${st('footer_contact_title')}</div>
+            <ul class="footer-contact-list">
+              <li class="footer-contact-item">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 14s4.5-4.1 4.5-7.8a4.5 4.5 0 1 0-9 0C3.5 9.9 8 14 8 14Z"/><circle cx="8" cy="6.2" r="1.5"/></svg>
+                <span>Jl. RS. Fatmawati Raya No.28 AA 1, Lt. 2, Cilandak, Jakarta Selatan 12420</span>
+              </li>
+              <li class="footer-contact-item">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3.5" width="12" height="9" rx="1.5"/><path d="m2.5 4.5 5.5 4 5.5-4"/></svg>
+                <a href="mailto:contact@ice.or.id">contact@ice.or.id</a>
+              </li>
+              <li class="footer-contact-item">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13.5 7.8a5.5 5.5 0 0 1-8.1 4.8L2.5 13.5l.9-2.8a5.5 5.5 0 1 1 10.1-2.9Z"/></svg>
+                <a href="https://wa.me/${WA_PHONE}" target="_blank" rel="noopener noreferrer">+62 857-1804-1993</a>
+              </li>
+              <li class="footer-contact-item">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M8 4.8V8l2.2 1.4"/></svg>
+                <span data-shared-i18n="topbar_hours">${st('topbar_hours')}</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="container footer-bottom">
+          <span>&copy; 2024–2026 ICE.CORP · INTERNATIONAL CREATIVES EXCHANGE</span>
           <button type="button" class="ledger-trigger" id="open-ledger-btn" data-shared-i18n="footer_internal_btn">
             ${st('footer_internal_btn')}
           </button>
@@ -281,8 +364,8 @@
       <dialog id="quick-drawer" class="drawer-dialog" aria-labelledby="drawer-title">
         <div class="panel-head">
           <div>
-            <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--crimson);" id="drawer-eyebrow">ICE CORP</div>
-            <h3 class="serif" style="font-size: 28px; line-height: 1.1; margin-top: 2px;" id="drawer-title">Layanan</h3>
+            <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brand-teal);" id="drawer-eyebrow">ICE.CORP</div>
+            <h3 class="serif" style="font-size: 26px; line-height: 1.15; margin-top: 2px;" id="drawer-title">Layanan</h3>
           </div>
           <button type="button" class="panel-close" id="drawer-close-btn" aria-label="Close">
             <svg class="icon" viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13"/></svg>
@@ -294,8 +377,8 @@
       <dialog id="ledger-dialog" class="ice-dialog" aria-labelledby="ledger-dialog-title">
         <div class="panel-head">
           <div>
-            <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--crimson);" data-shared-i18n="ledger_eyebrow">${st('ledger_eyebrow')}</div>
-            <h3 class="serif" style="font-size: 28px; line-height: 1.1; margin-top: 2px;" id="ledger-dialog-title" data-shared-i18n="ledger_title">${st('ledger_title')}</h3>
+            <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brand-teal);" data-shared-i18n="ledger_eyebrow">${st('ledger_eyebrow')}</div>
+            <h3 class="serif" style="font-size: 26px; line-height: 1.15; margin-top: 2px;" id="ledger-dialog-title" data-shared-i18n="ledger_title">${st('ledger_title')}</h3>
           </div>
           <button type="button" class="panel-close" id="ledger-close-btn" aria-label="Close">
             <svg class="icon" viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13"/></svg>
@@ -307,8 +390,8 @@
       <dialog id="lightbox-dialog" class="lightbox-dialog" aria-labelledby="lb-title">
         <div class="panel-head">
           <div>
-            <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber-bright);" id="lb-domain"></div>
-            <h3 class="serif" style="font-size: 26px; line-height: 1.1; margin-top: 2px; color: #FFFFFF;" id="lb-title">Preview</h3>
+            <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brand-cyan);" id="lb-domain"></div>
+            <h3 class="serif" style="font-size: 24px; line-height: 1.15; margin-top: 2px; color: #FFFFFF;" id="lb-title">Preview</h3>
           </div>
           <div style="display: flex; align-items: center; gap: 10px;">
             <a href="#" target="_blank" rel="noopener noreferrer" id="lb-visit" class="btn btn-paper-solid btn-sm">
@@ -320,7 +403,7 @@
             </button>
           </div>
         </div>
-        <div style="padding: 16px; background-color: #0D0E10;">
+        <div style="padding: 16px; background-color: #091214;">
           <img id="lb-img" src="" alt="" style="width: 100%; max-height: 74vh; object-fit: contain; margin: 0 auto;" />
         </div>
       </dialog>
@@ -334,6 +417,13 @@
     document.querySelectorAll('[data-lang-switch]').forEach(btn => {
       btn.addEventListener('click', () => setLanguage(btn.dataset.langSwitch));
     });
+
+    const headerEl = document.getElementById('ice-shared-header');
+    const syncScroll = () => {
+      if (headerEl) headerEl.classList.toggle('is-scrolled', window.scrollY > 24);
+    };
+    window.addEventListener('scroll', syncScroll, { passive: true });
+    syncScroll();
 
     const ecoBtn = document.getElementById('eco-dropdown-btn');
     const ecoMenu = document.getElementById('eco-mega-menu');
@@ -446,7 +536,7 @@
     if (lang !== 'id' && lang !== 'en') return;
     currentLang = lang;
     document.documentElement.lang = lang;
-    try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) { }
     renderChromeContent();
     if (typeof pageConfig.onLangChange === 'function') {
       pageConfig.onLangChange(lang);
@@ -468,7 +558,7 @@
       : [];
     const selectedIdx = currentDrawerCtx.selectedIdx || 0;
 
-    document.getElementById('drawer-eyebrow').textContent = eyebrow || 'ICE CORP';
+    document.getElementById('drawer-eyebrow').textContent = eyebrow || 'ICE.CORP';
     document.getElementById('drawer-title').textContent = title || 'Layanan';
 
     document.getElementById('drawer-body').innerHTML = `
@@ -492,7 +582,7 @@
           <textarea id="sd-notes" class="form-textarea" placeholder="${escHtml(st('drawer_notes_ph'))}"></textarea>
         </div>
         <div class="form-error" id="sd-error"></div>
-        <button type="submit" class="btn btn-crimson" style="width: 100%;">
+        <button type="submit" class="btn btn-brand" style="width: 100%;">
           <span>${st('drawer_submit_wa')}</span>
           <svg class="icon" viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg>
         </button>
@@ -583,28 +673,28 @@
         </div>
 
         <div class="split-visual" aria-label="35% / 30% / 35% Allocation">
-          <div style="width: 35%; background-color: var(--ink);"></div>
-          <div style="width: 30%; background-color: var(--crimson);"></div>
-          <div style="width: 35%; background-color: var(--amber);"></div>
+          <div style="width: 35%; background-color: var(--brand-teal);"></div>
+          <div style="width: 30%; background-color: var(--brand-cyan);"></div>
+          <div style="width: 35%; background-color: var(--brand-olive);"></div>
         </div>
 
         <div class="split-cards">
           <div class="split-card">
-            <div class="mono" style="font-size: 10px; color: var(--ink-muted);">35% · ${st('l_bawa_tamu')}</div>
+            <div class="mono" style="font-size: 10px; color: var(--brand-teal);">35% · ${st('l_bawa_tamu')}</div>
             <div class="mono" style="font-size: 16px; font-weight: 600; margin-top: 6px;" id="live-sales-val">${formatIDR(salesShare)}</div>
           </div>
           <div class="split-card">
-            <div class="mono" style="font-size: 10px; color: var(--crimson);">30% · ${st('l_produksi')}</div>
+            <div class="mono" style="font-size: 10px; color: var(--brand-teal-mid);">30% · ${st('l_produksi')}</div>
             <div class="mono" style="font-size: 16px; font-weight: 600; margin-top: 6px;" id="live-prod-val">${formatIDR(prodShare)}</div>
           </div>
           <div class="split-card">
-            <div class="mono" style="font-size: 10px; color: var(--amber);">35% · ${st('l_petty')}</div>
+            <div class="mono" style="font-size: 10px; color: var(--brand-olive);">35% · ${st('l_petty')}</div>
             <div class="mono" style="font-size: 16px; font-weight: 600; margin-top: 6px;" id="live-petty-val">${formatIDR(pettyShare)}</div>
           </div>
         </div>
 
         <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
-          <button type="submit" class="btn btn-ink btn-sm">${st('l_add_btn')}</button>
+          <button type="submit" class="btn btn-brand btn-sm">${st('l_add_btn')}</button>
           <button type="button" class="btn btn-outline btn-sm" id="ledger-export-btn">${st('l_export_csv')}</button>
           <button type="button" class="btn btn-outline btn-sm" id="ledger-reset-btn">${st('l_reset_demo')}</button>
         </div>
@@ -624,31 +714,31 @@
           </thead>
           <tbody>
             ${ledgerDeals.map((deal, idx) => {
-              const s = Math.round(deal.amount * 0.35);
-              const p = Math.round(deal.amount * 0.30);
-              const pt = deal.amount - s - p;
-              return `
+      const s = Math.round(deal.amount * 0.35);
+      const p = Math.round(deal.amount * 0.30);
+      const pt = deal.amount - s - p;
+      return `
                 <tr>
                   <td>
                     <strong>${escHtml(deal.project)}</strong>
                     <div class="mono" style="font-size: 10px; color: var(--ink-muted);">${escHtml(deal.picSales)} / ${escHtml(deal.picProd)}</div>
                   </td>
                   <td class="mono">${formatIDR(deal.amount)}</td>
-                  <td class="mono">${formatIDR(s)}</td>
-                  <td class="mono" style="color: var(--crimson);">${formatIDR(p)}</td>
-                  <td class="mono" style="color: var(--amber);">${formatIDR(pt)}</td>
+                  <td class="mono" style="color: var(--brand-teal);">${formatIDR(s)}</td>
+                  <td class="mono" style="color: var(--brand-teal-mid);">${formatIDR(p)}</td>
+                  <td class="mono" style="color: var(--brand-olive);">${formatIDR(pt)}</td>
                   <td><button type="button" class="mega-pill" data-del-deal="${idx}" aria-label="Delete">✕</button></td>
                 </tr>
               `;
-            }).join('')}
+    }).join('')}
           </tbody>
           <tfoot>
             <tr>
               <td>${st('l_total_row')} (${ledgerDeals.length})</td>
               <td class="mono">${formatIDR(totalAmount)}</td>
-              <td class="mono">${formatIDR(totalSales)}</td>
-              <td class="mono" style="color: var(--crimson);">${formatIDR(totalProd)}</td>
-              <td class="mono" style="color: var(--amber);">${formatIDR(totalPetty)}</td>
+              <td class="mono" style="color: var(--brand-teal);">${formatIDR(totalSales)}</td>
+              <td class="mono" style="color: var(--brand-teal-mid);">${formatIDR(totalProd)}</td>
+              <td class="mono" style="color: var(--brand-olive);">${formatIDR(totalPetty)}</td>
               <td></td>
             </tr>
           </tfoot>

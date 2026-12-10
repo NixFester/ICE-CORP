@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Negeri Kami — Tari 38 Provinsi &amp; Sewa Baju Adat | ICE Corp</title>
   <meta name="description" content="Negeri Kami by ICE Corp: Pemesanan pertunjukan tarian tradisional 38 provinsi Indonesia serta sewa baju adat & aksesoris Nusantara." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,9 +18,9 @@
         <div class="breadcrumb-trail">
           <a href="index.html">ICE Corp</a>
           <span>/</span>
-          <span style="color: #FFFFFF;">Negeri Kami (negerikami.id)</span>
+          <span class="breadcrumb-current">Negeri Kami (negerikami.id)</span>
         </div>
-        <a href="https://negerikami.id" target="_blank" rel="noopener noreferrer" style="color: var(--amber-bright);">
+        <a href="https://negerikami.id" target="_blank" rel="noopener noreferrer" class="breadcrumb-live-link">
           negerikami.id ↗
         </a>
       </div>
@@ -38,8 +39,8 @@
               Pesan paket pertunjukan tari tradisional resmi dari 38 provinsi Indonesia untuk acara kenegaraan, korporasi, dan pernikahan, lengkap dengan layanan sewa baju adat dan aksesoris daerah.
             </p>
             <div class="hero-ctas">
-              <a href="#dance" class="btn btn-paper-solid" data-i18n="nk_cta_dance">Katalog Tari 38 Provinsi →</a>
-              <a href="#attire" class="btn btn-outline-light" data-i18n="nk_cta_attire">Sewa Baju Adat →</a>
+              <a href="#dance" class="btn btn-brand" data-i18n="nk_cta_dance">Katalog Tari 38 Provinsi →</a>
+              <a href="#attire" class="btn btn-dark-solid" data-i18n="nk_cta_attire">Sewa Baju Adat →</a>
             </div>
           </div>
 
@@ -122,8 +123,8 @@
         <div id="dance-quote-box" class="onboarding-wrap">
           <div class="onboarding-info">
             <div>
-              <div class="eyebrow" style="color: var(--amber-bright);">BOOKING PERTUNJUKAN TARI</div>
-              <h3 class="serif" style="font-size: 36px; line-height: 1.06; color: #FFFFFF; margin-bottom: 14px;" data-i18n="dance_form_title">
+              <div class="eyebrow" style="color: var(--brand-cyan);">BOOKING PERTUNJUKAN TARI</div>
+              <h3 class="serif" style="font-size: 32px; line-height: 1.1; color: #FFFFFF; margin-bottom: 14px;" data-i18n="dance_form_title">
                 Penawaran Pertunjukan Tari 38 Provinsi
               </h3>
               <p style="font-size: 14px; color: var(--ink-on-dark-muted); line-height: 1.65;" data-i18n="dance_form_desc">
@@ -390,7 +391,7 @@
             </div>
           </div>
           <div class="form-error" id="dk-err"></div>
-          <button type="submit" class="btn btn-crimson" style="width: 100%;">${lang === 'id' ? 'Kirim Permintaan Penawaran Tari' : 'Request Dance Quotation'} →</button>
+          <button type="submit" class="btn btn-brand" style="width: 100%;">${lang === 'id' ? 'Kirim Permintaan Penawaran Tari' : 'Request Dance Quotation'} →</button>
         </form>
       `;
 
@@ -439,7 +440,7 @@
                 <input type="number" id="qty-${a.id}" class="form-input mono" value="1" min="1" max="50" style="padding: 6px 8px; font-size: 12px;" onchange="updateAttireEst('${a.id}', ${a.pricePerDay})" />
               </div>
             </div>
-            <div class="mono" style="font-size: 11px; color: var(--crimson);" id="est-${a.id}">
+            <div class="mono" style="font-size: 11px; color: var(--brand-teal);" id="est-${a.id}">
               Est. 1 set (1 hari): ${ICECorp.formatIDR(a.pricePerDay)}
             </div>
           </div>

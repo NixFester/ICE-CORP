@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TradeIndonesia — Cover Buku Katalog &amp; Iklan Portal | ICE Corp</title>
   <meta name="description" content="Ajukan Cover Buku Katalog TradeIndonesia dan pasang iklan artikel atau video promosi di portal B2B TradeIndonesia.co.id melalui ICE Corp." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,9 +18,9 @@
         <div class="breadcrumb-trail">
           <a href="index.html">ICE Corp</a>
           <span>/</span>
-          <span style="color: #FFFFFF;">TradeIndonesia (tradeindonesia.co.id)</span>
+          <span class="breadcrumb-current">TradeIndonesia (tradeindonesia.co.id)</span>
         </div>
-        <a href="https://tradeindonesia.co.id" target="_blank" rel="noopener noreferrer" style="color: var(--amber-bright);">
+        <a href="https://tradeindonesia.co.id" target="_blank" rel="noopener noreferrer" class="breadcrumb-live-link">
           tradeindonesia.co.id ↗
         </a>
       </div>
@@ -38,8 +39,8 @@
               Masuk ke dalam buku katalog resmi TradeIndonesia yang dibagikan ke pembeli internasional dan kamar dagang, serta tingkatkan eksposur merek Anda melalui artikel advertorial dan video promosi portal.
             </p>
             <div class="hero-ctas">
-              <a href="#catalog" class="btn btn-paper-solid" data-i18n="ti_cta_cat">Ajukan Cover Buku Katalog →</a>
-              <a href="#ads" class="btn btn-outline-light" data-i18n="ti_cta_ads">Pasang Iklan (Artikel / Video) →</a>
+              <a href="#catalog" class="btn btn-brand" data-i18n="ti_cta_cat">Ajukan Cover Buku Katalog →</a>
+              <a href="#ads" class="btn btn-dark-solid" data-i18n="ti_cta_ads">Pasang Iklan (Artikel / Video) →</a>
             </div>
           </div>
 
@@ -110,7 +111,7 @@
 
         <div class="split-grid-2">
           <!-- Submission Form -->
-          <div class="onboarding-form-box" style="border: 1px solid var(--ink); background: var(--bg-white);" id="cat-form-wrap"></div>
+          <div class="onboarding-form-box surface-card" id="cat-form-wrap"></div>
 
           <!-- Live Interactive Book Cover Mockup -->
           <div class="book-stage">
@@ -119,7 +120,7 @@
             </div>
             <div class="book-cover-mockup" id="live-book-mockup">
               <div>
-                <div style="display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; color: var(--amber-bright); margin-bottom: 14px;">
+                <div style="display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; color: var(--brand-cyan); margin-bottom: 14px;">
                   <span>TRADEINDONESIA.CO.ID</span>
                   <span>EDISI 2026</span>
                 </div>
@@ -139,7 +140,7 @@
               </div>
 
               <div style="display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid rgba(255,255,255,0.16); padding-top: 12px; font-family: var(--font-mono); font-size: 10px;">
-                <span id="mk-hs" style="color: var(--amber-bright);">HS / KAPASITAS: TERVERIFIKASI</span>
+                <span id="mk-hs" style="color: var(--brand-cyan);">HS / KAPASITAS: TERVERIFIKASI</span>
                 <span style="color: rgba(255,255,255,0.6);">ICE CORP CURATED</span>
               </div>
             </div>
@@ -276,7 +277,7 @@
     function renderCatalogForm() {
       const lang = ICECorp.getLang();
       document.getElementById('cat-form-wrap').innerHTML = `
-        <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; color: var(--crimson); margin-bottom: 6px;">FORMULIR KURASI KATALOG</div>
+        <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; color: var(--brand-teal); margin-bottom: 6px;">FORMULIR KURASI KATALOG</div>
         <h3 class="serif" style="font-size: 28px; margin-bottom: 16px;">${lang === 'id' ? 'Data Pengajuan Cover Katalog' : 'Catalog Cover Submission Details'}</h3>
         <form id="ti-cat-form" novalidate>
           <div class="form-grid-2">
@@ -318,7 +319,7 @@
           </div>
 
           <div class="form-error" id="tc-err"></div>
-          <button type="submit" class="btn btn-crimson" style="width: 100%;">${lang === 'id' ? 'Ajukan Cover Buku Katalog via WhatsApp' : 'Submit Catalog Cover via WhatsApp'} →</button>
+          <button type="submit" class="btn btn-brand" style="width: 100%;">${lang === 'id' ? 'Ajukan Cover Buku Katalog via WhatsApp' : 'Submit Catalog Cover via WhatsApp'} →</button>
         </form>
       `;
 
@@ -371,11 +372,11 @@
               <span class="tag-pill-muted">${ad.type}</span>
             </div>
             <h3 class="serif" style="font-size: 25px; line-height: 1.12; margin-bottom: 10px;">${ad.title[lang]}</h3>
-            <div class="price-tag" style="margin-bottom: 14px; color: var(--crimson);">${ICECorp.formatIDR(ad.price)}</div>
+            <div class="price-tag" style="margin-bottom: 14px;">${ICECorp.formatIDR(ad.price)}</div>
             <ul class="tier-list">
               ${ad.deliverables[lang].map(d => `
                 <li>
-                  <svg class="icon" style="color: var(--crimson); margin-top: 2px;" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>
+                  <svg class="icon" style="color: var(--brand-teal); margin-top: 2px;" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>
                   <span>${d}</span>
                 </li>
               `).join('')}

@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PAKINDO — Konsultan Hukum WNA, 20 Wisata RI &amp; Toko Pakistan | ICE Corp</title>
   <meta name="description" content="Hub komersial PAKINDO (Pakistan–Indonesia): Konsultan Hukum Orang Asing (Visa, KITAS, PT PMA), Promosi 20 Destinasi Wisata Indonesia, dan Toko Baju & Aksesoris Pakistan." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -18,9 +19,9 @@
         <div class="breadcrumb-trail">
           <a href="index.html">ICE Corp</a>
           <span>/</span>
-          <span style="color: #FFFFFF;">PAKINDO (pakistanindonesia.com)</span>
+          <span class="breadcrumb-current">PAKINDO (pakistanindonesia.com)</span>
         </div>
-        <a href="https://pakistanindonesia.com" target="_blank" rel="noopener noreferrer" style="color: var(--amber-bright);">
+        <a href="https://pakistanindonesia.com" target="_blank" rel="noopener noreferrer" class="breadcrumb-live-link">
           pakistanindonesia.com ↗
         </a>
       </div>
@@ -39,9 +40,9 @@
               Melayani konsultasi hukum resmi bagi warga negara asing (WNA), mempromosikan 20 destinasi unggulan pariwisata Indonesia, serta menyediakan kurasi busana dan aksesoris autentik Pakistan.
             </p>
             <div class="hero-ctas">
-              <a href="#legal" class="btn btn-paper-solid" data-i18n="pk_cta_legal">Konsultan Hukum WNA →</a>
-              <a href="#tourism" class="btn btn-outline-light" data-i18n="pk_cta_tour">20 Tempat Wisata →</a>
-              <a href="#store" class="btn btn-outline-light" data-i18n="pk_cta_store">Toko Baju Pakistan →</a>
+              <a href="#legal" class="btn btn-brand" data-i18n="pk_cta_legal">Konsultan Hukum WNA →</a>
+              <a href="#tourism" class="btn btn-dark-solid" data-i18n="pk_cta_tour">20 Tempat Wisata →</a>
+              <a href="#store" class="btn btn-outline" data-i18n="pk_cta_store">Toko Baju Pakistan →</a>
             </div>
           </div>
 
@@ -101,9 +102,9 @@
         </div>
 
         <div class="split-grid-2">
-          <div class="grid-2-cards" id="legal-cards-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--hairline-light); border-left: 1px solid var(--hairline-light); background: var(--bg-white);"></div>
+          <div class="grid-2-cards" id="legal-cards-grid"></div>
 
-          <div class="onboarding-form-box" style="border: 1px solid var(--ink); background: var(--bg-white);" id="legal-form-wrap"></div>
+          <div class="onboarding-form-box surface-card" id="legal-form-wrap"></div>
         </div>
       </div>
     </section>
@@ -174,7 +175,7 @@
   <dialog id="bag-dialog" class="drawer-dialog" aria-labelledby="bag-dialog-title">
     <div class="panel-head">
       <div>
-        <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--crimson);">PAKINDO STORE</div>
+        <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brand-teal);">PAKINDO STORE</div>
         <h3 class="serif" style="font-size: 28px; line-height: 1.1; margin-top: 2px;" id="bag-dialog-title" data-i18n="bag_title">Keranjang Pesanan</h3>
       </div>
       <button type="button" class="panel-close" id="bag-close-btn" aria-label="Close">
@@ -352,7 +353,7 @@
     function renderLegal() {
       const lang = ICECorp.getLang();
       document.getElementById('legal-cards-grid').innerHTML = LEGAL_SERVICES.map(s => `
-        <div class="cell-card" style="${selectedLegalId === s.id ? 'border: 1px solid var(--crimson); background: #FCFBF8;' : ''}">
+        <div class="cell-card ${selectedLegalId === s.id ? 'is-selected' : ''}">
           <div>
             <div class="card-top-meta">
               <span class="card-index">${s.code}</span>
@@ -361,14 +362,14 @@
             <h3 class="serif" style="font-size: 24px; line-height: 1.15; margin-bottom: 8px;">${s.title[lang]}</h3>
             <p style="font-size: 13px; color: var(--ink-muted); line-height: 1.55;">${s.desc[lang]}</p>
           </div>
-          <button type="button" class="btn btn-sm ${selectedLegalId === s.id ? 'btn-crimson' : 'btn-outline'}" onclick="selectLegal('${s.id}')">
+          <button type="button" class="btn btn-sm ${selectedLegalId === s.id ? 'btn-brand' : 'btn-outline'}" onclick="selectLegal('${s.id}')">
             ${selectedLegalId === s.id ? (lang === 'id' ? 'Dipilih ✓' : 'Selected ✓') : (lang === 'id' ? 'Pilih Layanan' : 'Select Service')}
           </button>
         </div>
       `).join('');
 
       document.getElementById('legal-form-wrap').innerHTML = `
-        <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; color: var(--crimson); margin-bottom: 6px;">PAKINDO LEGAL DESK</div>
+        <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; color: var(--brand-teal); margin-bottom: 6px;">PAKINDO LEGAL DESK</div>
         <h3 class="serif" style="font-size: 30px; margin-bottom: 18px;">${t('legal_form_title')}</h3>
         <form id="pk-legal-form" novalidate>
           <div class="form-grid-2">
@@ -442,7 +443,7 @@
               <span class="tag-pill-muted">${d.season}</span>
             </div>
             <h3 class="serif" style="font-size: 25px; line-height: 1.12; margin-bottom: 6px;">${d.name}</h3>
-            <div class="mono" style="font-size: 11px; color: var(--crimson); margin-bottom: 8px;">${d.prov}</div>
+            <div class="mono" style="font-size: 11px; color: var(--brand-teal); margin-bottom: 8px;">${d.prov}</div>
             <p style="font-size: 12.5px; color: var(--ink-muted);">${d.tag[lang]}</p>
           </div>
           <button type="button" class="action-chip" onclick="inquireTour('${d.name.replace(/'/g, "\\'")}', '${d.prov.replace(/'/g, "\\'")}')">
@@ -548,7 +549,7 @@
           `).join('')}
           <div style="display: flex; justify-content: space-between; padding: 14px 0; font-weight: 700;">
             <span>Total</span>
-            <span class="mono" style="color: var(--crimson);">${ICECorp.formatIDR(total)}</span>
+            <span class="mono" style="color: var(--brand-teal);">${ICECorp.formatIDR(total)}</span>
           </div>
         </div>
         <form id="bag-checkout-form" novalidate>
@@ -565,7 +566,7 @@
             <input type="tel" id="bg-wa" class="form-input" required />
           </div>
           <div class="form-error" id="bg-err"></div>
-          <button type="submit" class="btn btn-crimson" style="width: 100%;">${t('bag_checkout')} →</button>
+          <button type="submit" class="btn btn-brand" style="width: 100%;">${t('bag_checkout')} →</button>
         </form>
       `;
 

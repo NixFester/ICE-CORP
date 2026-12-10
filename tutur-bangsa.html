@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tutur Bangsa — Roadshow Provinsi/Kota &amp; Bedah Buku | ICE Corp</title>
   <meta name="description" content="Tutur Bangsa siap hadir ke daerah provinsi/kota untuk forum literasi, rekaman Tutur Audio, serta program Bedah Buku kolaboratif." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,9 +18,9 @@
         <div class="breadcrumb-trail">
           <a href="index.html">ICE Corp</a>
           <span>/</span>
-          <span style="color: #FFFFFF;">Tutur Bangsa (tuturbangsa.com)</span>
+          <span class="breadcrumb-current">Tutur Bangsa (tuturbangsa.com)</span>
         </div>
-        <a href="https://tuturbangsa.com" target="_blank" rel="noopener noreferrer" style="color: var(--amber-bright);">
+        <a href="https://tuturbangsa.com" target="_blank" rel="noopener noreferrer" class="breadcrumb-live-link">
           tuturbangsa.com ↗
         </a>
       </div>
@@ -37,8 +38,8 @@
               Ruang baca, pikir, dan bicara Indonesia lintas 6 kanal editorial dan audio. Undang tim Tutur Bangsa ke pemerintah daerah, kampus, dan komunitas kota Anda, atau ajukan buku untuk dibedah bersama.
             </p>
             <div class="hero-ctas">
-              <a href="#roadshow" class="btn btn-paper-solid" data-i18n="tb_cta_road">Undang ke Provinsi / Kota →</a>
-              <a href="#bedah-buku" class="btn btn-outline-light" data-i18n="tb_cta_book">Ajukan Bedah Buku →</a>
+              <a href="#roadshow" class="btn btn-brand" data-i18n="tb_cta_road">Undang ke Provinsi / Kota →</a>
+              <a href="#bedah-buku" class="btn btn-dark-solid" data-i18n="tb_cta_book">Ajukan Bedah Buku →</a>
             </div>
           </div>
 
@@ -108,8 +109,8 @@
         </div>
 
         <div class="split-grid-2">
-          <div id="roadshow-formats-grid" style="display: grid; grid-template-columns: 1fr; border-top: 1px solid var(--hairline-light); border-left: 1px solid var(--hairline-light); background: var(--bg-white);"></div>
-          <div class="onboarding-form-box" style="border: 1px solid var(--ink); background: var(--bg-white);" id="roadshow-form-wrap"></div>
+          <div id="roadshow-formats-grid" style="display: grid; grid-template-columns: 1fr; gap: 16px;"></div>
+          <div class="onboarding-form-box surface-card" id="roadshow-form-wrap"></div>
         </div>
       </div>
     </section>
@@ -130,8 +131,8 @@
         <div class="onboarding-wrap">
           <div class="onboarding-info">
             <div>
-              <div class="eyebrow" style="color: var(--amber-bright);">KURASI BEDAH BUKU</div>
-              <h3 class="serif" style="font-size: 36px; line-height: 1.06; color: #FFFFFF; margin-bottom: 14px;" data-i18n="book_panel_title">
+              <div class="eyebrow" style="color: var(--brand-cyan);">KURASI BEDAH BUKU</div>
+              <h3 class="serif" style="font-size: 32px; line-height: 1.1; color: #FFFFFF; margin-bottom: 14px;" data-i18n="book_panel_title">
                 Dari Naskah Menjadi Dialog Publik
               </h3>
               <ul class="tier-list" style="color: var(--ink-on-dark-muted);">
@@ -230,7 +231,7 @@
     function renderRoadshow() {
       const lang = ICECorp.getLang();
       document.getElementById('roadshow-formats-grid').innerHTML = ROADSHOW_FORMATS.map(f => `
-        <div class="cell-card" style="${selectedFormat === f.id ? 'border: 1px solid var(--crimson); background: #FCFBF8;' : ''}">
+        <div class="cell-card ${selectedFormat === f.id ? 'is-selected' : ''}">
           <div>
             <div class="card-top-meta">
               <span class="card-index">${f.code}</span>
@@ -239,14 +240,14 @@
             <h3 class="serif" style="font-size: 25px; line-height: 1.15; margin-bottom: 6px;">${f.title[lang]}</h3>
             <p style="font-size: 13px; color: var(--ink-muted); line-height: 1.55;">${f.desc[lang]}</p>
           </div>
-          <button type="button" class="btn btn-sm ${selectedFormat === f.id ? 'btn-crimson' : 'btn-outline'}" onclick="chooseFormat('${f.id}')">
+          <button type="button" class="btn btn-sm ${selectedFormat === f.id ? 'btn-brand' : 'btn-outline'}" onclick="chooseFormat('${f.id}')">
             ${selectedFormat === f.id ? (lang === 'id' ? 'Format Dipilih ✓' : 'Selected ✓') : (lang === 'id' ? 'Pilih Format Ini' : 'Select Format')}
           </button>
         </div>
       `).join('');
 
       document.getElementById('roadshow-form-wrap').innerHTML = `
-        <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; color: var(--crimson); margin-bottom: 6px;">UNDANGAN DAERAH</div>
+        <div class="mono" style="font-size: 10px; letter-spacing: 0.14em; color: var(--brand-teal); margin-bottom: 6px;">UNDANGAN DAERAH</div>
         <h3 class="serif" style="font-size: 28px; margin-bottom: 16px;">${lang === 'id' ? 'Formulir Undangan Provinsi / Kota' : 'Provincial / City Invitation Form'}</h3>
         <form id="tb-road-form" novalidate>
           <div class="form-grid-2">
@@ -332,7 +333,7 @@
             <textarea id="bb-syn" class="form-textarea" placeholder="Ceritakan gagasan utama buku dan target audiens bedah buku..."></textarea>
           </div>
           <div class="form-error" id="bb-err"></div>
-          <button type="submit" class="btn btn-crimson" style="width: 100%;">${lang === 'id' ? 'Ajukan Bedah Buku via WhatsApp' : 'Submit Book Review via WhatsApp'} →</button>
+          <button type="submit" class="btn btn-brand" style="width: 100%;">${lang === 'id' ? 'Ajukan Bedah Buku via WhatsApp' : 'Submit Book Review via WhatsApp'} →</button>
         </form>
       `;
 
