@@ -36,16 +36,17 @@
       nav_modules: 'Modul',
       nav_agency: 'Agensi Digital',
       nav_pricing: 'Paket Web',
+      nav_org: 'Struktur',
       nav_founder: 'Atta Ul Karim',
       nav_cta: 'Pesan Web (5 Hari)',
       mega_title: 'DIREKTORI EKOSISTEM ICE (09 DOMAIN AKTIF)',
       mega_view_all: 'Lihat Semua',
       mega_open_hub: 'Buka Hub',
       footer_tagline: 'Hub penghubung komersial & agensi digital di bawah naungan International Creatives Exchange (ICE) Indonesia.',
-      footer_mod_title: 'MODUL LAYANAN ICE CORP',
-      footer_dir_title: 'EKOSISTEM ICE (09 DOMAIN)',
-      footer_contact_title: 'HUBUNGI KAMI',
-      footer_internal_btn: 'Portal Internal (Simulasi Komisi 35/30/35)',
+      footer_mod_title: 'Explore',
+      footer_dir_title: 'Featured Programs',
+      footer_contact_title: 'Get In Touch',
+      footer_internal_btn: 'Portal Internal (35/30/35)',
       ledger_eyebrow: 'PORTAL INTERNAL KEUANGAN ICE CORP',
       ledger_title: 'Simulasi & Buku Besar Komisi (35 / 30 / 35)',
       l_project: 'Nama Proyek / Klien',
@@ -85,16 +86,17 @@
       nav_modules: 'Modules',
       nav_agency: 'Digital Agency',
       nav_pricing: 'Web Packages',
+      nav_org: 'Structure',
       nav_founder: 'Atta Ul Karim',
       nav_cta: 'Order Web (5 Days)',
       mega_title: 'LIVE ICE ECOSYSTEM DIRECTORY (09 DOMAINS)',
       mega_view_all: 'View All',
       mega_open_hub: 'Open Hub',
       footer_tagline: 'Commercial hub & digital engineering studio uniting all platforms under International Creatives Exchange (ICE).',
-      footer_mod_title: 'ICE CORP SERVICE MODULES',
-      footer_dir_title: 'ICE ECOSYSTEM (09 DOMAINS)',
-      footer_contact_title: 'CONTACT US',
-      footer_internal_btn: 'Internal Portal (35/30/35 Commission Ledger)',
+      footer_mod_title: 'Explore',
+      footer_dir_title: 'Featured Programs',
+      footer_contact_title: 'Get In Touch',
+      footer_internal_btn: 'Internal Portal (35/30/35)',
       ledger_eyebrow: 'ICE CORP INTERNAL FINANCE PORTAL',
       ledger_title: 'Commission Simulator & Ledger (35 / 30 / 35)',
       l_project: 'Project / Client Name',
@@ -175,15 +177,15 @@
       .replace(/"/g, '&quot;');
   }
 
-  function socialLinksMarkup() {
+  function socialLinksMarkup(cls = 'topbar-social-link') {
     return `
-      <a href="https://ice.or.id" target="_blank" rel="noopener noreferrer" class="topbar-social-link" aria-label="ICE Organization Website">
+      <a href="https://ice.or.id" target="_blank" rel="noopener noreferrer" class="${cls}" aria-label="ICE Organization Website">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M2 8h12M8 2a9 9 0 0 1 0 12M8 2a9 9 0 0 0 0 12"/></svg>
       </a>
-      <a href="https://wa.me/${WA_PHONE}" target="_blank" rel="noopener noreferrer" class="topbar-social-link" aria-label="WhatsApp ICE Corp">
+      <a href="https://wa.me/${WA_PHONE}" target="_blank" rel="noopener noreferrer" class="${cls}" aria-label="WhatsApp ICE Corp">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13.5 7.8a5.5 5.5 0 0 1-8.1 4.8L2.5 13.5l.9-2.8a5.5 5.5 0 1 1 10.1-2.9Z"/></svg>
       </a>
-      <a href="mailto:contact@ice.or.id" class="topbar-social-link" aria-label="Email ICE Corp">
+      <a href="mailto:contact@ice.or.id" class="${cls}" aria-label="Email ICE Corp">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3.5" width="12" height="9" rx="1.5"/><path d="m2.5 4.5 5.5 4 5.5-4"/></svg>
       </a>
     `;
@@ -246,7 +248,7 @@
             <div class="mega-dropdown" id="eco-mega-menu">
               <div class="mega-header">
                 <span data-shared-i18n="mega_title">${st('mega_title')}</span>
-                <a href="index.html#ecosystem" style="color: var(--brand-teal); font-weight: 700;" data-shared-i18n="mega_view_all">${st('mega_view_all')}</a>
+                <a href="index.html#ecosystem" style="color: var(--ice-gold-warm); font-weight: 700;" data-shared-i18n="mega_view_all">${st('mega_view_all')}</a>
               </div>
               <div class="mega-grid" id="mega-menu-grid"></div>
             </div>
@@ -256,6 +258,7 @@
           <a href="index.html#pricing" class="nav-link" data-nav="pricing" data-shared-i18n="nav_pricing">${st('nav_pricing')}</a>
           <a href="pakindo.html" class="nav-link" data-nav="pakindo">PAKINDO</a>
           <a href="negeri-kami.html" class="nav-link" data-nav="negerikami">Negeri Kami</a>
+          <a href="index.html#struktur-organisasi" class="nav-link" data-nav="org" data-shared-i18n="nav_org">${st('nav_org')}</a>
           <a href="atta-ul-karim.html" class="nav-link" data-nav="founder" data-shared-i18n="nav_founder">${st('nav_founder')}</a>
         </nav>
 
@@ -271,7 +274,12 @@
           </a>
 
           <button type="button" class="mobile-toggle-btn" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false">
-            <svg class="icon" viewBox="0 0 16 16"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+            <svg class="icon icon-grid" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="7.5" height="7.5" rx="2" />
+              <rect x="13.5" y="3" width="7.5" height="7.5" rx="2" />
+              <rect x="3" y="13.5" width="7.5" height="7.5" rx="2" />
+              <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2" />
+            </svg>
           </button>
         </div>
       </div>
@@ -284,6 +292,7 @@
           <a href="trade-indonesia.html"><span>TradeIndonesia (Katalog &amp; Iklan)</span><span>→</span></a>
           <a href="tutur-bangsa.html"><span>Tutur Bangsa (Daerah &amp; Bedah Buku)</span><span>→</span></a>
           <a href="1langkah.html"><span>1Langkah (Pelatihan Kustom)</span><span>→</span></a>
+          <a href="index.html#struktur-organisasi"><span data-shared-i18n="nav_org">${st('nav_org')}</span><span>→</span></a>
           <a href="atta-ul-karim.html"><span>Atta Ul Karim</span><span>→</span></a>
           <a href="index.html#agency"><span data-shared-i18n="nav_agency">${st('nav_agency')}</span><span>→</span></a>
         </div>
@@ -304,12 +313,16 @@
       <div class="container">
         <div class="footer-grid">
           <div>
-            <a href="index.html" class="footer-logo-plaque" aria-label="ICE.CORP Home">
-              <img src="assets/img/ice-corp-logo.png" alt="ICE.CORP Logo" width="112" height="105" loading="lazy" />
+            <a href="index.html" class="footer-brand-lockup" aria-label="ICE.CORP Home">
+              <img src="assets/img/ice-corp-mark.png" alt="ICE.CORP Logo" width="44" height="34" loading="lazy" />
+              <div>
+                <div class="footer-brand-title">ICE.CORP</div>
+                <div class="footer-brand-sub">INTERNATIONAL CREATIVES EXCHANGE</div>
+              </div>
             </a>
             <p class="footer-tagline" data-shared-i18n="footer_tagline">${st('footer_tagline')}</p>
-            <div class="topbar-socials">
-              ${socialLinksMarkup()}
+            <div class="footer-socials">
+              ${socialLinksMarkup('footer-social-btn')}
             </div>
           </div>
 
@@ -320,7 +333,7 @@
 
           <div>
             <div class="footer-col-title" data-shared-i18n="footer_dir_title">${st('footer_dir_title')}</div>
-            <div class="footer-domains" id="footer-domains-grid"></div>
+            <div class="footer-links" id="footer-domains-grid"></div>
           </div>
 
           <div>
@@ -403,12 +416,21 @@
             </button>
           </div>
         </div>
-        <div style="padding: 16px; background-color: #091214;">
+        <div style="padding: 16px; background-color: #0D0D0C;">
           <img id="lb-img" src="" alt="" style="width: 100%; max-height: 74vh; object-fit: contain; margin: 0 auto;" />
         </div>
       </dialog>
     `;
     document.body.appendChild(dialogsWrap);
+
+    const backTopBtn = document.createElement('button');
+    backTopBtn.type = 'button';
+    backTopBtn.id = 'ice-back-to-top';
+    backTopBtn.className = 'ice-back-to-top';
+    backTopBtn.setAttribute('aria-label', 'Back to top');
+    backTopBtn.innerHTML = '<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10l5-5 5 5"/></svg>';
+    backTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    document.body.appendChild(backTopBtn);
 
     bindChromeEvents();
   }
@@ -419,8 +441,10 @@
     });
 
     const headerEl = document.getElementById('ice-shared-header');
+    const backTopEl = document.getElementById('ice-back-to-top');
     const syncScroll = () => {
       if (headerEl) headerEl.classList.toggle('is-scrolled', window.scrollY > 24);
+      if (backTopEl) backTopEl.classList.toggle('visible', window.scrollY > 360);
     };
     window.addEventListener('scroll', syncScroll, { passive: true });
     syncScroll();
@@ -498,28 +522,43 @@
 
     const modulesGrid = document.getElementById('footer-modules-grid');
     if (modulesGrid) {
-      const modules = [
-        { label: 'PAKINDO Hub', href: 'pakindo.html' },
-        { label: 'Negeri Kami (38 Prov)', href: 'negeri-kami.html' },
-        { label: 'TradeIndonesia', href: 'trade-indonesia.html' },
-        { label: 'Tutur Bangsa', href: 'tutur-bangsa.html' },
-        { label: '1Langkah Training', href: '1langkah.html' },
-        { label: 'Atta Ul Karim', href: 'atta-ul-karim.html' }
-      ];
-      modulesGrid.innerHTML = modules.map(m => `
+      const exploreLinks = currentLang === 'id'
+        ? [
+            { label: 'Tentang ICE Corp', href: 'index.html#founder' },
+            { label: 'Struktur Organisasi', href: 'index.html#struktur-organisasi' },
+            { label: 'Ekosistem Platform', href: 'index.html#ecosystem' },
+            { label: 'Cara Kami Bekerja', href: 'index.html#methodology' },
+            { label: 'Paket Website', href: 'index.html#pricing' },
+            { label: 'Form Onboarding', href: 'index.html#onboarding' }
+          ]
+        : [
+            { label: 'About ICE Corp', href: 'index.html#founder' },
+            { label: 'Organizational Structure', href: 'index.html#struktur-organisasi' },
+            { label: 'Ecosystem Platforms', href: 'index.html#ecosystem' },
+            { label: 'How We Work', href: 'index.html#methodology' },
+            { label: 'Website Packages', href: 'index.html#pricing' },
+            { label: 'Onboarding Form', href: 'index.html#onboarding' }
+          ];
+      modulesGrid.innerHTML = exploreLinks.map(m => `
         <a href="${m.href}" class="footer-domain-link">
           <span>${m.label}</span>
-          <span>→</span>
         </a>
       `).join('');
     }
 
     const domainsGrid = document.getElementById('footer-domains-grid');
     if (domainsGrid) {
-      domainsGrid.innerHTML = ALL_9_DOMAINS.map(item => `
-        <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="footer-domain-link">
-          <span>${item.domain}</span>
-          <svg class="icon" viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg>
+      const featured = [
+        { label: 'TradeIndonesia', href: 'trade-indonesia.html' },
+        { label: 'PAKINDO', href: 'pakindo.html' },
+        { label: '1Langkah Training', href: '1langkah.html' },
+        { label: 'Negeri Kami Festival', href: 'negeri-kami.html' },
+        { label: 'Tutur Bangsa Media', href: 'tutur-bangsa.html' },
+        { label: 'Atta Ul Karim', href: 'atta-ul-karim.html' }
+      ];
+      domainsGrid.innerHTML = featured.map(item => `
+        <a href="${item.href}" class="footer-domain-link">
+          <span>${item.label}</span>
         </a>
       `).join('');
     }

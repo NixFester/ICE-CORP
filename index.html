@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -19,83 +19,165 @@
 <body>
   <main id="top">
     <!-- =======================================================================
-         1. EDITORIAL HERO SECTION (DARK OBSIDIAN)
+         1. EDITORIAL HERO SECTION + MONOCHROME LOGO STRIP (ice.or.id Band 1-3)
     ======================================================================= -->
-    <section class="hero-band">
+    <section class="hero-band bg-geo-pattern">
       <div class="container hero-inner">
         <div class="hero-grid">
           <div class="hero-left">
             <div class="hero-eyebrow" data-i18n="hero_eyebrow">
-              INTERNATIONAL CREATIVES EXCHANGE • HUB KOMERSIAL &amp; DIGITAL
+              KOLABORASI KREATIF &amp; SOLUSI DIGITAL
             </div>
             <h1 class="hero-headline" id="hero-headline-el">
-              Satu Ekosistem. Jembatan <em>Kolaborasi</em> &amp; Solusi Digital.
+              Membangun Ekosistem Melalui Kolaborasi &amp; Teknologi
             </h1>
             <p class="hero-sub" data-i18n="hero_sub">
               ICE Corp menghubungkan seluruh platform aktif International Creatives Exchange dengan layanan komersial
-              B2B, booking program budaya &amp; edukasi, serta pengembangan website 5 hari kerja, ERP, dan iPOS.
+              B2B, program budaya &amp; edukasi, serta pengembangan website 5 hari kerja, ERP, dan iPOS.
             </p>
             <div class="hero-ctas">
-                <a href="#ecosystem" class="btn btn-brand">
-                  <span data-i18n="hero_cta_1">Jelajahi Ekosistem</span>
-                  <svg class="icon" viewBox="0 0 16 16">
-                    <path d="M8 3v10M4 9l4 4 4-4" />
-                  </svg>
-                </a>
-                  <a href="#onboarding" class="btn btn-dark-solid">
-                    <span data-i18n="hero_cta_2">Bangun Website (5 Hari Kerja)</span>
-                    <svg class="icon" viewBox="0 0 16 16">
-                      <path d="M3 8h10M9 4l4 4-4 4" />
-                    </svg>
-                  </a>
-                    <a href="atta-ul-karim.html" class="btn btn-outline">
-                      <span data-i18n="hero_cta_3">Web Pribadi Atta Ul Karim →</span>
-                    </a>
+              <a href="#ecosystem" class="btn btn-brand">
+                <span data-i18n="hero_cta_1">Lihat Program Kami</span>
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </a>
+              <a href="#onboarding" class="btn btn-dark-solid">
+                <span data-i18n="hero_cta_2">Bangun Website 5 Hari</span>
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </a>
             </div>
           </div>
 
           <div class="hero-right-visual">
             <div class="hero-visual-panel">
               <div class="hero-visual-frame">
-                <img src="assets/img/hero-ice-hub.webp" alt="Super-Portal Ekosistem Web &amp; Agensi Digital ICE Corp"
+                <img src="assets/img/hero-ice-hub.webp" alt="Ekosistem Web &amp; Agensi Digital ICE Corp"
                   fetchpriority="high" />
-                <div class="hero-logo-badge">
-                  <img src="assets/img/ice-corp-mark.png" alt="ICE.CORP" width="24" height="18" />
-                  <span>ICE.CORP HUB</span>
-                </div>
-              </div>
-              <div class="hero-visual-caption">
-                <span>ICE.CORP SUPER-PORTAL · WEB &amp; DIGITAL ECOSYSTEM</span>
-                <span class="live-dot">09 LIVE DOMAINS</span>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Hairline Metrics Strip -->
-      <div class="metrics-strip">
+      <!-- Monochrome Platform Wordmark Strip -->
+      <div class="logo-strip-band">
         <div class="container">
-          <div class="metrics-grid">
-            <div class="metric-cell">
-              <div class="metric-val">09</div>
-              <div class="metric-label" data-i18n="m_platforms">Platform Aktif</div>
+          <p class="logo-strip-caption" id="logo-strip-caption-el">
+            Menjalankan lebih dari <strong>09 platform unggulan</strong> bersama ratusan mitra lintas industri di
+            Indonesia
+          </p>
+          <div class="logo-marquee-grid">
+            <a href="#ecosystem" class="logo-mark-pill">TRADE INDONESIA</a>
+            <a href="#ecosystem" class="logo-mark-pill">tutur bangsa</a>
+            <a href="#ecosystem" class="logo-mark-pill">Negeri Kami.id</a>
+            <a href="#ecosystem" class="logo-mark-pill">1Langkah</a>
+            <a href="#ecosystem" class="logo-mark-pill">ICA AWARDS</a>
+            <a href="#ecosystem" class="logo-mark-pill">PAKINDO</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         2. ABOUT ICE CORP & FOUNDER COLLAGE (ice.or.id Band 4)
+    ======================================================================= -->
+    <section id="founder" class="section-white">
+      <div class="container">
+        <div class="about-collage-grid">
+          <div class="collage-stage">
+            <div class="collage-main-wrap">
+              <img src="assets/img/agency-studio.webp" alt="Kolaborasi &amp; Studio Digital ICE Corp"
+                class="collage-main-img" loading="lazy" decoding="async" />
             </div>
-            <div class="metric-cell">
-              <div class="metric-val">38</div>
-              <div class="metric-label" data-i18n="m_provinces">Provinsi Budaya</div>
+
+            <div class="collage-card-cream">
+              <div class="collage-donut" aria-hidden="true"></div>
+              <div>
+                <div class="collage-card-val" data-i18n="m_sla_val">5 Hari</div>
+                <div class="collage-card-lbl" data-i18n="collage_stat_lbl">SLA Fokus Aksi Nyata</div>
+              </div>
             </div>
-            <div class="metric-cell">
-              <div class="metric-val">20</div>
-              <div class="metric-label" data-i18n="m_tourism">Destinasi Wisata RI</div>
+
+            <div class="collage-portrait-group">
+              <div class="collage-badge-gold">
+                <strong>9</strong>
+                <span data-i18n="collage_badge">Platform<br />Unggulan</span>
+              </div>
+              <div class="collage-portrait-float">
+                <img src="assets/img/atta-ul-karim-founder.jpg" alt="Potret Founder ICE — Atta Ul Karim" loading="lazy"
+                  decoding="async" />
+              </div>
             </div>
-            <div class="metric-cell">
-              <div class="metric-val" data-i18n="m_sla_val">5 Hari</div>
-              <div class="metric-label" data-i18n="m_sla_label">SLA Pembuatan Web</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val" data-i18n="m_legal_val">Resmi</div>
-              <div class="metric-label" data-i18n="m_legal_label">Terdaftar Kemenkum RI</div>
+          </div>
+
+          <div>
+            <div class="eyebrow" data-i18n="founder_eyebrow">TENTANG ICE CORP</div>
+            <h2 class="about-title" data-i18n="founder_section_title">
+              Wujud Kolaborasi Nyata Untuk Kemajuan Ekosistem Digital.
+            </h2>
+            <p class="about-lead" data-i18n="founder_bio">
+              Dipimpin oleh Atta Ul Karim, International Creatives Exchange (ICE) Corp menjembatani ekosistem kreatif,
+              perdagangan B2B, diplomasi budaya Indonesia–Pakistan, serta layanan agensi teknologi digital terukur.
+            </p>
+
+            <ul class="about-checklist">
+              <li class="about-check-item">
+                <span class="about-check-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16">
+                    <path d="M3 8.5l3 3 7-7" />
+                  </svg></span>
+                <span data-i18n="chk_1">Kolaborasi Kreatif</span>
+              </li>
+              <li class="about-check-item">
+                <span class="about-check-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16">
+                    <path d="M3 8.5l3 3 7-7" />
+                  </svg></span>
+                <span data-i18n="chk_2">Perdagangan Global</span>
+              </li>
+              <li class="about-check-item">
+                <span class="about-check-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16">
+                    <path d="M3 8.5l3 3 7-7" />
+                  </svg></span>
+                <span data-i18n="chk_3">Agensi Digital 5 Hari</span>
+              </li>
+              <li class="about-check-item">
+                <span class="about-check-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16">
+                    <path d="M3 8.5l3 3 7-7" />
+                  </svg></span>
+                <span data-i18n="chk_4">Diplomasi Internasional</span>
+              </li>
+              <li class="about-check-item">
+                <span class="about-check-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16">
+                    <path d="M3 8.5l3 3 7-7" />
+                  </svg></span>
+                <span data-i18n="chk_5">Pemberdayaan Generasi</span>
+              </li>
+              <li class="about-check-item">
+                <span class="about-check-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16">
+                    <path d="M3 8.5l3 3 7-7" />
+                  </svg></span>
+                <span data-i18n="chk_6">Terdaftar Kemenkum RI</span>
+              </li>
+            </ul>
+
+            <div class="about-founder-sign">
+              <div>
+                <div class="serif" style="font-size: 20px; color: var(--ink);">Atta Ul Karim</div>
+                <div style="font-size: 13px; color: var(--ink-muted);" data-i18n="founder_roles">
+                  Founder &amp; Global Head ICE
+                </div>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                <a href="atta-ul-karim.html" class="btn btn-pill-outline btn-sm" data-i18n="founder_hub_btn">
+                  Profil &amp; Penghargaan →
+                </a>
+                <button type="button" class="btn btn-dark-solid btn-sm" id="founder-quick-btn"
+                  data-i18n="founder_cta_collab">
+                  Undang Kolaborasi
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -103,36 +185,131 @@
     </section>
 
     <!-- =======================================================================
-         2. ECOSYSTEM BRIDGE — ASYMMETRIC BENTO INDEX WITH LIVE SCREENSHOTS
+         3. ECOSYSTEM BRIDGE — OVERLAPPING SPLIT-PANEL GRID (ice.or.id Band 5)
     ======================================================================= -->
-    <section id="ecosystem" class="section-light">
+    <section id="ecosystem" class="section-white bg-batik-light">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow" data-i18n="eco_eyebrow">01 / JEMBATAN EKOSISTEM</div>
-            <h2 class="section-title" data-i18n="eco_title">Direktori Platform &amp; Layanan Komersial</h2>
-          </div>
+        <div class="section-head section-head--center">
+          <div class="eyebrow" data-i18n="eco_eyebrow">APA YANG KAMI JEMBATANI</div>
+          <h2 class="section-title" data-i18n="eco_title">Ekosistem Platform yang Menggerakkan Perubahan</h2>
           <p class="section-desc" data-i18n="eco_desc">
-            Pratinjau langsung situs aktif di bawah naungan ICE beserta tautan eksternal (↗) dan akses menuju modul
-            layanan komersial khusus ICE Corp (→).
+            Berbagai platform unggulan di bawah naungan ICE beserta akses menuju layanan komersial khusus ICE Corp dan
+            tautan resmi masing-masing unit.
           </p>
         </div>
 
         <div class="filter-bar" id="eco-filter-bar" role="tablist"></div>
-        <div class="bento-grid" id="eco-bento-grid"></div>
+        <div class="icps-grid" id="eco-bento-grid"></div>
       </div>
     </section>
 
     <!-- =======================================================================
-         3. ICE CORP DIGITAL AGENCY & B2B SOLUTIONS (DARK OBSIDIAN)
+         4. STRUKTUR ORGANISASI — BLACK & GOLD DIRECTORY (ice.or.id/struktur-organisasi)
     ======================================================================= -->
-    <section id="agency" class="section-dark">
+    <section id="struktur-organisasi" class="section-dark org-section" aria-labelledby="org-heading">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow" data-i18n="agency_eyebrow">02 / AGENSI DIGITAL &amp; SOLUSI B2B</div>
-            <h2 class="section-title" data-i18n="agency_title">Teknologi Bisnis &amp; Pertumbuhan Digital</h2>
+        <div class="org-hero">
+          <div class="org-hero-pill" data-i18n="org_pill">• STRUKTUR ORGANISASI</div>
+          <h2 class="org-hero-title" id="org-heading">Struktur <span>Organisasi</span></h2>
+          <p class="org-hero-sub" data-i18n="org_sub">
+            Jajaran kepemimpinan eksekutif ICE Corp yang menggerakkan kolaborasi ekosistem kreatif dan inovasi teknologi
+            digital.
+          </p>
+          <div class="org-hero-dash" aria-hidden="true"></div>
+        </div>
+
+        <div class="org-sec">
+          <div class="org-sec-head">
+            <span class="org-tier-badge" aria-hidden="true">01</span>
+            <div>
+              <h3 class="org-sec-title" data-i18n="org_tier_title">Kepemimpinan Eksekutif</h3>
+              <p class="org-sec-sub" data-i18n="org_tier_sub">Pucuk kepemimpinan &amp; arah teknologi ICE Corp</p>
+            </div>
+            <div class="org-sec-rule" aria-hidden="true"></div>
           </div>
+
+          <div class="org-grid" id="org-structure-grid">
+            <article class="org-card org-card--lead">
+              <div class="org-portrait-frame">
+                <img src="assets/img/atta-ul-karim-founder.jpg" alt="Potret Founder ICE Corp — Atta Ul Karim"
+                  width="148" height="185" decoding="async" />
+              </div>
+              <header>
+                <h4>Atta Ul Karim</h4>
+                <span class="org-role-pill">Founder</span>
+              </header>
+              <p>Inisiator ekosistem International Creatives Exchange (ICE) yang memimpin arah visi strategis, diplomasi
+                budaya lintas negara, dan ekspansi kemitraan bisnis global.</p>
+              <footer>
+                <a href="atta-ul-karim.html" class="org-btn-pill org-btn-outline">
+                  <span>Buka Profil<span class="sr-only"> — Atta Ul Karim</span></span>
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" />
+                  </svg>
+                </a>
+              </footer>
+            </article>
+
+            <article class="org-card org-card--lead">
+              <div class="org-portrait-frame">
+                <img src="assets/img/zaky-afrizal-cto.png"
+                  alt="Potret Chief Technical Officer ICE Corp — Zaky Afrizal, C. DM" width="148" height="185"
+                  decoding="async" />
+              </div>
+              <header>
+                <h4>Zaky Afrizal, C. DM</h4>
+                <span class="org-role-pill">Chief Technical Officer</span>
+              </header>
+              <p>Memimpin arsitektur teknologi ICE Corp — mencakup pengembangan web &amp; aplikasi 5 hari kerja, sistem
+                ERP stok inventori, kasir iPOS, serta integrasi digital ekosistem.</p>
+              <footer>
+                <button type="button" class="org-btn-pill org-btn-outline" onclick="openOrgDrawer('zaky-afrizal')">
+                  <span>Konsultasi Teknis<span class="sr-only"> — Zaky Afrizal, C. DM</span></span>
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" />
+                  </svg>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. CARA KAMI BEKERJA — 2x2 HARD-OFFSET SLA CARDS (ice.or.id Band 7)
+    ======================================================================= -->
+    <section id="methodology" class="section-white bg-batik-light">
+      <div class="container">
+        <div class="methodology-split" style="margin-bottom: 0;">
+          <div>
+            <div class="eyebrow" data-i18n="pricing_eyebrow">CARA KAMI BEKERJA</div>
+            <h2 class="methodology-title" data-i18n="pricing_title">Terstruktur. Eksekusi 5 Hari Kerja.</h2>
+            <p class="methodology-desc" data-i18n="pricing_desc">
+              Setiap proyek web dan sistem bisnis ICE Corp dikerjakan dengan standar arsitektur yang jelas — mulai dari
+              verifikasi materi hingga serah terima Go-Live.
+            </p>
+            <a href="#onboarding" class="btn btn-navy">
+              <span data-i18n="method_cta">Mulai Perjalanan Bersama</span>
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="icps-feature-grid" id="sla-steps"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. ICE CORP DIGITAL AGENCY & B2B SOLUTIONS (DARK BATIK BAND)
+    ======================================================================= -->
+    <section id="agency" class="section-dark bg-batik-dark">
+      <div class="container">
+        <div class="section-head section-head--center is-dark">
+          <div class="eyebrow" data-i18n="agency_eyebrow">SOLUSI DIGITAL &amp; AGENSI B2B</div>
+          <h2 class="section-title" data-i18n="agency_title">Teknologi Bisnis &amp; Pertumbuhan Digital</h2>
           <p class="section-desc" data-i18n="agency_desc">
             Unit komersial ICE Corp menghadirkan pembuatan website terstandar, aplikasi mobile, manajemen media sosial,
             sistem ERP stok inventori, hingga kasir digital iPOS.
@@ -145,137 +322,51 @@
     </section>
 
     <!-- =======================================================================
-         4. PAKET WEBSITE (BRONZE, SILVER, PLATINUM) & 5-DAY SLA + FORM
+         7. PAKET WEBSITE & FORM KEBUTUHAN PERUSAHAAN
     ======================================================================= -->
-    <section id="pricing" class="section-light">
+    <section id="pricing" class="section-light" style="border-bottom: none;">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow" data-i18n="pricing_eyebrow">03 / PAKET WEBSITE &amp; ALUR 5 HARI KERJA</div>
-            <h2 class="section-title" data-i18n="pricing_title">Paket Terstandar. Eksekusi Terukur.</h2>
-          </div>
-          <p class="section-desc" data-i18n="pricing_desc">
-            Pilih paket Bronze, Silver, atau Platinum sesuai skala bisnis Anda. Klik paket di bawah untuk langsung
-            memilihnya pada Form Kebutuhan Isi Perusahaan.
+        <div class="section-head section-head--center">
+          <div class="eyebrow" data-i18n="pkg_eyebrow">PAKET WEBSITE TERSTANDAR</div>
+          <h2 class="section-title" data-i18n="pkg_title">Pilih Skala Bisnis Anda</h2>
+          <p class="section-desc" data-i18n="pkg_desc">
+            Klik Bronze, Silver, atau Platinum untuk langsung mengisi Form Kebutuhan Isi Perusahaan di bawah.
           </p>
         </div>
 
         <div class="pricing-grid" id="pricing-grid"></div>
 
-        <div class="sla-strip">
-          <div class="sla-strip-head">
-            <span data-i18n="sla_head_left">LINIMASA PRODUKSI 5 HARI KERJA</span>
-            <span style="color: var(--ink-muted);" data-i18n="sla_head_right">DIMULAI SETELAH MATERI FORM LENGKAP</span>
-          </div>
-          <div class="sla-steps" id="sla-steps"></div>
-        </div>
-
         <div id="onboarding" class="onboarding-wrap">
           <div class="onboarding-info">
             <div>
-                <div class="eyebrow" style="color: var(--brand-cyan);" data-i18n="form_eyebrow">FORMULIR ONBOARDING
-                  KLIEN</div>
-                  class="serif" style="font-size: 32px; line-height: 1.1; color: #FFFFFF; margin-bottom: 16px;"
-                  data-i18n="form_title">
-                  Form Kebutuhan Isi Perusahaan
-                </h3>
-                <p style="font-size: 14px; color: var(--ink-on-dark-muted); line-height: 1.65; margin-bottom: 20px;"
-                  data-i18n="form_desc">
-                  Lengkapi 3 kelompok data perusahaan Anda (Identitas, Konten Bisnis, Kontak &amp; Referensi) untuk
-                  memulai hitungan 5 hari kerja.
-                </p>
-                <ul class="tier-list" style="color: var(--ink-on-dark-muted);">
-                  <li style="border-color: var(--hairline-dark);">01 · Identitas Perusahaan, Logo &amp; Warna Brand</li>
-                  <li style="border-color: var(--hairline-dark);">02 · Profil, Visi/Misi &amp; Daftar Produk/Layanan
-                  </li>
-                  <li style="border-color: var(--hairline-dark);">03 · Alamat, WhatsApp, Sosmed &amp; 2–3 Referensi</li>
-                </ul>
+              <div class="eyebrow" style="color: var(--ice-accent);" data-i18n="form_eyebrow">FORMULIR ONBOARDING KLIEN
               </div>
-
-              <div
-                style="border-top: 1px solid var(--hairline-dark); padding-top: 20px; font-family: var(--font-mono); font-size: 11px; color: var(--ink-on-dark-muted); line-height: 1.8;">
-                <div style="color: #FFFFFF; margin-bottom: 4px;">ICE CORP PRODUCTION DESK</div>
-                <div>WA: +62 857-1804-1993</div>
-                <div>EMAIL: contact@ice.or.id</div>
-              </div>
+              <h3 class="serif" style="font-size: 30px; line-height: 1.15; color: #FFFFFF; margin-bottom: 14px;"
+                data-i18n="form_title">
+                Form Kebutuhan Isi Perusahaan
+              </h3>
+              <p style="font-size: 14px; color: var(--ink-on-dark-muted); line-height: 1.65; margin-bottom: 20px;"
+                data-i18n="form_desc">
+                Lengkapi 3 kelompok data perusahaan Anda (Identitas, Konten Bisnis, Kontak &amp; Referensi) untuk
+                memulai hitungan 5 hari kerja.
+              </p>
+              <ul class="tier-list" style="color: var(--ink-on-dark-muted);">
+                <li style="border-color: var(--border-dark);">01 · Identitas Perusahaan, Logo &amp; Warna Brand</li>
+                <li style="border-color: var(--border-dark);">02 · Profil, Visi/Misi &amp; Daftar Produk/Layanan</li>
+                <li style="border-color: var(--border-dark);">03 · Alamat, WhatsApp, Sosmed &amp; 2–3 Referensi</li>
+              </ul>
             </div>
 
-            <div class="onboarding-form-box" id="onboarding-form-container"></div>
-          </div>
-        </div>
-    </section>
-
-    <!-- =======================================================================
-         5. FOUNDER SPOTLIGHT — ATTA UL KARIM
-    ======================================================================= -->
-    <section id="founder" class="section-white" style="border-bottom: none;">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow" data-i18n="founder_eyebrow">04 / PROFIL PENDIRI</div>
-            <h2 class="section-title" data-i18n="founder_section_title">Kepemimpinan &amp; Rekam Jejak</h2>
-          </div>
-          <a href="atta-ul-karim.html" class="btn btn-ink btn-sm" data-i18n="founder_hub_btn">
-            Buka Web Pribadi Atta Ul Karim →
-          </a>
-        </div>
-
-        <div class="founder-layout">
-          <div class="founder-aside">
-            <div class="auk-portrait-spotlight">
-              <div class="auk-portrait-frame">
-                <img src="assets/img/atta-ul-karim-portrait.jpg" alt="Potret Resmi Atta Ul Karim" decoding="async" />
+            <div
+              style="border-top: 1px solid var(--border-dark); padding-top: 20px; font-family: var(--font-mono); font-size: 11px; color: var(--ink-on-dark-muted); line-height: 1.8;">
+              <div style="color: var(--ice-accent); margin-bottom: 4px; font-weight: 700;">ICE CORP PRODUCTION DESK
               </div>
-              <div class="auk-nameplate">
-                <span>ATTA UL KARIM</span>
-                <span>FOUNDER · ICE</span>
-              </div>
-            </div>
-
-            <ul class="awards-list" id="founder-awards-list"></ul>
-          </div>
-
-          <div class="founder-main">
-            <div class="browser-frame" style="margin-bottom: 8px;">
-              <div class="browser-bar">
-                <span class="browser-url">https://attaulkarim.id</span>
-                <button type="button" class="browser-zoom-btn"
-                  onclick="ICECorp.openLightbox('assets/screenshots/attaulkarim.webp', 'Atta Ul Karim Official Hub', 'https://attaulkarim.id', 'attaulkarim.id')">Zoom
-                  ↗</button>
-              </div>
-              <div class="browser-viewport" style="aspect-ratio: 16 / 8;"
-                onclick="ICECorp.openLightbox('assets/screenshots/attaulkarim.webp', 'Atta Ul Karim Official Hub', 'https://attaulkarim.id', 'attaulkarim.id')">
-                <img src="assets/screenshots/attaulkarim.webp" alt="Situs resmi Atta Ul Karim attaulkarim.id"
-                  decoding="async" />
-              </div>
-            </div>
-
-            <h3 class="serif" style="font-size: clamp(38px, 4.2vw, 52px); line-height: 1.02;">Atta Ul Karim</h3>
-            <div class="mono"
-              style="font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); line-height: 1.7;"
-              data-i18n="founder_roles">
-              Pendiri &amp; Global Head ICE · Co-Owner Al-Barkat Karpet · Pendiri Yayasan Bakti Merah Putih
-            </div>
-            <p style="font-size: 15px; color: var(--ink-muted); line-height: 1.7; max-width: 600px;"
-              data-i18n="founder_bio">
-              Pengusaha, tokoh publik, dan inisiator kolaborasi lintas negara yang menjembatani ekosistem kreatif,
-              perdagangan B2B, diplomasi budaya Indonesia–Pakistan, serta gerakan sosial kemanusiaan.
-            </p>
-            <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px;">
-              <a href="atta-ul-karim.html" class="btn btn-crimson">
-                <span data-i18n="founder_hub_btn">Buka Web Pribadi Atta Ul Karim →</span>
-              </a>
-              <a href="https://attaulkarim.id" target="_blank" rel="noopener noreferrer" class="btn btn-ink">
-                <span data-i18n="founder_cta_site">Kunjungi attaulkarim.id</span>
-                <svg class="icon" viewBox="0 0 16 16">
-                  <path d="M4 12L12 4M6 4h6v6" />
-                </svg>
-              </a>
-              <button type="button" class="btn btn-outline" id="founder-quick-btn">
-                <span data-i18n="founder_cta_collab">Undang Pembicara &amp; Kolaborasi</span>
-              </button>
+              <div>WA: +62 857-1804-1993</div>
+              <div>EMAIL: contact@ice.or.id</div>
             </div>
           </div>
+
+          <div class="onboarding-form-box" id="onboarding-form-container"></div>
         </div>
       </div>
     </section>
@@ -286,41 +377,45 @@
     const HOME_I18N = {
       id: {
         page_title: 'ICE Corp — Hub Ekosistem & Agensi Digital',
-        hero_eyebrow: 'INTERNATIONAL CREATIVES EXCHANGE • HUB KOMERSIAL & DIGITAL',
-        hero_headline_html: 'Satu Ekosistem. Jembatan <em>Kolaborasi</em> &amp; Solusi Digital.',
-        hero_sub: 'ICE Corp menghubungkan seluruh platform aktif International Creatives Exchange dengan layanan komersial B2B, booking program budaya & edukasi, serta pengembangan website 5 hari kerja, ERP, dan iPOS.',
-        hero_cta_1: 'Jelajahi Ekosistem',
-        hero_cta_2: 'Bangun Website (5 Hari Kerja)',
-        hero_cta_3: 'Web Pribadi Atta Ul Karim →',
-        m_platforms: 'Platform Aktif',
-        m_provinces: 'Provinsi Budaya',
-        m_tourism: 'Destinasi Wisata RI',
+        hero_eyebrow: 'KOLABORASI KREATIF & SOLUSI DIGITAL',
+        hero_headline_html: 'Membangun Ekosistem Melalui Kolaborasi &amp; Teknologi',
+        hero_sub: 'ICE Corp menghubungkan seluruh platform aktif International Creatives Exchange dengan layanan komersial B2B, program budaya & edukasi, serta pengembangan website 5 hari kerja, ERP, dan iPOS.',
+        hero_cta_1: 'Lihat Program Kami',
+        hero_cta_2: 'Bangun Website 5 Hari',
+        logo_strip_html: 'Menjalankan lebih dari <strong>09 platform unggulan</strong> bersama ratusan mitra lintas industri di Indonesia',
+        collage_badge: 'Platform Unggulan',
+        collage_stat_lbl: 'SLA Fokus Aksi Nyata',
+        chk_1: 'Kolaborasi Kreatif',
+        chk_2: 'Perdagangan Global',
+        chk_3: 'Agensi Digital 5 Hari',
+        chk_4: 'Diplomasi Internasional',
+        chk_5: 'Pemberdayaan Generasi',
+        chk_6: 'Terdaftar Kemenkum RI',
         m_sla_val: '5 Hari',
-        m_sla_label: 'SLA Pembuatan Web',
-        m_legal_val: 'Resmi',
-        m_legal_label: 'Terdaftar Kemenkum RI',
-        eco_eyebrow: '01 / JEMBATAN EKOSISTEM',
-        eco_title: 'Direktori Platform & Layanan Komersial',
-        eco_desc: 'Pratinjau langsung situs aktif di bawah naungan ICE beserta tautan eksternal (↗) dan akses menuju modul layanan komersial khusus ICE Corp (→).',
-        visit_prefix: 'Kunjungi',
-        agency_eyebrow: '02 / AGENSI DIGITAL & SOLUSI B2B',
+        eco_eyebrow: 'APA YANG KAMI JEMBATANI',
+        eco_title: 'Ekosistem Platform yang Menggerakkan Perubahan',
+        eco_desc: 'Berbagai platform unggulan di bawah naungan ICE beserta akses menuju layanan komersial khusus ICE Corp dan tautan resmi masing-masing unit.',
+        more_btn: 'Selengkapnya',
+        preview_hint: 'Lihat Pratinjau',
+        agency_eyebrow: 'SOLUSI DIGITAL & AGENSI B2B',
         agency_title: 'Teknologi Bisnis & Pertumbuhan Digital',
         agency_desc: 'Unit komersial ICE Corp menghadirkan pembuatan website terstandar, aplikasi mobile, manajemen media sosial, sistem ERP stok inventori, hingga kasir digital iPOS.',
-        pricing_eyebrow: '03 / PAKET WEBSITE & ALUR 5 HARI KERJA',
-        pricing_title: 'Paket Terstandar. Eksekusi Terukur.',
-        pricing_desc: 'Pilih paket Bronze, Silver, atau Platinum sesuai skala bisnis Anda. Klik paket di bawah untuk langsung memilihnya pada Form Kebutuhan Isi Perusahaan.',
-        sla_head_left: 'LINIMASA PRODUKSI 5 HARI KERJA',
-        sla_head_right: 'DIMULAI SETELAH MATERI FORM LENGKAP',
+        pricing_eyebrow: 'CARA KAMI BEKERJA',
+        pricing_title: 'Terstruktur. Eksekusi 5 Hari Kerja.',
+        pricing_desc: 'Setiap proyek web dan sistem bisnis ICE Corp dikerjakan dengan standar arsitektur yang jelas — mulai dari verifikasi materi hingga serah terima Go-Live.',
+        pkg_eyebrow: 'PAKET WEBSITE TERSTANDAR',
+        pkg_title: 'Pilih Skala Bisnis Anda',
+        pkg_desc: 'Klik Bronze, Silver, atau Platinum untuk langsung mengisi Form Kebutuhan Isi Perusahaan di bawah.',
+        method_cta: 'Mulai Perjalanan Bersama',
         form_eyebrow: 'FORMULIR ONBOARDING KLIEN',
         form_title: 'Form Kebutuhan Isi Perusahaan',
         form_desc: 'Lengkapi 3 kelompok data perusahaan Anda (Identitas, Konten Bisnis, Kontak & Referensi) untuk memulai hitungan 5 hari kerja.',
-        founder_eyebrow: '04 / PROFIL PENDIRI',
-        founder_section_title: 'Kepemimpinan & Rekam Jejak',
-        founder_hub_btn: 'Buka Web Pribadi Atta Ul Karim →',
-        founder_roles: 'Pendiri & Global Head ICE · Co-Owner Al-Barkat Karpet · Pendiri Yayasan Bakti Merah Putih',
-        founder_bio: 'Pengusaha, tokoh publik, dan inisiator kolaborasi lintas negara yang menjembatani ekosistem kreatif, perdagangan B2B, diplomasi budaya Indonesia–Pakistan, serta gerakan sosial kemanusiaan.',
-        founder_cta_site: 'Kunjungi attaulkarim.id',
-        founder_cta_collab: 'Undang Pembicara & Kolaborasi',
+        founder_eyebrow: 'TENTANG ICE CORP',
+        founder_section_title: 'Wujud Kolaborasi Nyata Untuk Kemajuan Ekosistem Digital.',
+        founder_hub_btn: 'Profil & Penghargaan →',
+        founder_roles: 'Founder & Global Head ICE',
+        founder_bio: 'Dipimpin oleh Atta Ul Karim, International Creatives Exchange (ICE) Corp menjembatani ekosistem kreatif, perdagangan B2B, diplomasi budaya Indonesia–Pakistan, serta layanan agensi teknologi digital terukur.',
+        founder_cta_collab: 'Undang Kolaborasi',
         popular_badge: 'Paling Populer',
         choose_tier: 'Pilih Paket',
         platform_label: 'Jenis Platform (09)',
@@ -356,45 +451,54 @@
         receipt_title: 'Ringkasan Brief Siap Dikirim',
         btn_send_wa: 'Kirim via WhatsApp',
         btn_copy_brief: 'Salin Teks Brief',
-        btn_edit_form: 'Ubah Data'
+        btn_edit_form: 'Ubah Data',
+        org_pill: '• STRUKTUR ORGANISASI',
+        org_title_html: 'Struktur <span>Organisasi</span>',
+        org_sub: 'Jajaran kepemimpinan eksekutif ICE Corp yang menggerakkan kolaborasi ekosistem kreatif dan inovasi teknologi digital.',
+        org_tier_title: 'Kepemimpinan Eksekutif',
+        org_tier_sub: 'Pucuk kepemimpinan & arah teknologi ICE Corp'
       },
       en: {
         page_title: 'ICE Corp — Ecosystem Hub & Digital Agency',
-        hero_eyebrow: 'INTERNATIONAL CREATIVES EXCHANGE • COMMERCIAL & DIGITAL HUB',
-        hero_headline_html: 'One Ecosystem. Bridging <em>Collaboration</em> &amp; Digital Solutions.',
+        hero_eyebrow: 'INTERNATIONAL CREATIVE COLLABORATION • DIGITAL HUB',
+        hero_headline_html: 'Building Ecosystems Through Collaboration &amp; Technology',
         hero_sub: 'ICE Corp connects all live International Creatives Exchange platforms with commercial B2B services, cultural & training bookings, and 5-working-day web, ERP, and iPOS engineering.',
-        hero_cta_1: 'Explore Ecosystem',
-        hero_cta_2: 'Build Website (5 Working Days)',
-        hero_cta_3: 'Atta Ul Karim Personal Hub →',
-        m_platforms: 'Active Platforms',
-        m_provinces: 'Cultural Provinces',
-        m_tourism: 'Tourism Destinations',
+        hero_cta_1: 'Explore Programs',
+        hero_cta_2: 'Build Website (5 Days)',
+        logo_strip_html: 'Operating more than <strong>09 flagship platforms</strong> with hundreds of strategic partners across Indonesia',
+        collage_badge: 'Flagship Platforms',
+        collage_stat_lbl: 'Action-Driven Web SLA',
+        chk_1: 'Creative Collaboration',
+        chk_2: 'Global Export Trade',
+        chk_3: '5-Day Digital Agency',
+        chk_4: 'Cultural Diplomacy',
+        chk_5: 'Youth Empowerment',
+        chk_6: 'Ministry of Law Registered',
         m_sla_val: '5 Days',
-        m_sla_label: 'Web Build SLA',
-        m_legal_val: 'Verified',
-        m_legal_label: 'Registered Ministry of Law',
-        eco_eyebrow: '01 / ECOSYSTEM BRIDGE',
-        eco_title: 'Connected Platforms & Commercial Gateways',
-        eco_desc: 'Live previews of all connected ICE platforms with direct outbound links (↗) and commercial workflow hubs inside ICE Corp (→).',
-        visit_prefix: 'Visit',
-        agency_eyebrow: '02 / DIGITAL AGENCY & B2B SOLUTIONS',
+        eco_eyebrow: 'WHAT WE BRIDGE',
+        eco_title: 'Connected Platforms Driving Real Impact',
+        eco_desc: 'Live flagship platforms under ICE paired with commercial service gateways inside ICE Corp and official unit websites.',
+        more_btn: 'Learn More',
+        preview_hint: 'View Preview',
+        agency_eyebrow: 'DIGITAL AGENCY & B2B SOLUTIONS',
         agency_title: 'Enterprise Systems & Digital Growth',
         agency_desc: 'ICE Corp operates a full-scale commercial studio delivering standardized websites, mobile apps, social media campaigns, multi-warehouse ERP, and modern iPOS systems.',
-        pricing_eyebrow: '03 / WEB PACKAGES & 5-WORKING-DAY SLA',
-        pricing_title: 'Standardized Tiers. Predictable Delivery.',
-        pricing_desc: 'Choose Bronze, Silver, or Platinum. Clicking any tier pre-selects it in the Company Requirements Onboarding Form below.',
-        sla_head_left: '5-WORKING-DAY PRODUCTION TIMELINE',
-        sla_head_right: 'STARTS UPON MATERIAL VERIFICATION',
+        pricing_eyebrow: 'HOW WE WORK',
+        pricing_title: 'Structured. Delivered in 5 Working Days.',
+        pricing_desc: 'Every web and enterprise build follows a clear, disciplined workflow — from material verification through final Go-Live handover.',
+        pkg_eyebrow: 'STANDARDIZED WEB PACKAGES',
+        pkg_title: 'Choose Your Business Scale',
+        pkg_desc: 'Select Bronze, Silver, or Platinum to pre-fill the Company Requirements Onboarding Form below.',
+        method_cta: 'Start Your Journey',
         form_eyebrow: 'CLIENT ONBOARDING FORM',
         form_title: 'Company Requirements Form',
         form_desc: 'Complete the 3 company onboarding groups (Identity, Business Content, Contact & References) to start the 5-working-day countdown.',
-        founder_eyebrow: '04 / FOUNDER SPOTLIGHT',
-        founder_section_title: 'Leadership & Recognition',
-        founder_hub_btn: 'Open Atta Ul Karim Personal Hub →',
-        founder_roles: 'Founder & Global Head ICE · Co-Owner Al-Barkat Carpets · Founder Yayasan Bakti Merah Putih',
-        founder_bio: 'Entrepreneur, public figure, and cross-border ecosystem builder uniting creative industries, B2B export trade, Indonesia–Pakistan cultural diplomacy, and humanitarian initiatives.',
-        founder_cta_site: 'Visit attaulkarim.id',
-        founder_cta_collab: 'Book Speaking & Collaboration',
+        founder_eyebrow: 'ABOUT ICE CORP',
+        founder_section_title: 'Built From Purpose to Advance Indonesia’s Digital Ecosystem.',
+        founder_hub_btn: 'Profile & Awards →',
+        founder_roles: 'Founder & Global Head ICE',
+        founder_bio: 'Led by Atta Ul Karim, International Creatives Exchange (ICE) Corp unites creative industries, B2B export trade, Indonesia–Pakistan cultural diplomacy, and measurable digital engineering.',
+        founder_cta_collab: 'Collaborate',
         popular_badge: 'Most Popular',
         choose_tier: 'Select Tier',
         platform_label: 'Platform Types (09)',
@@ -430,7 +534,12 @@
         receipt_title: 'Structured Brief Ready to Send',
         btn_send_wa: 'Send via WhatsApp',
         btn_copy_brief: 'Copy Brief Text',
-        btn_edit_form: 'Edit Details'
+        btn_edit_form: 'Edit Details',
+        org_pill: '• ORGANIZATIONAL STRUCTURE',
+        org_title_html: 'Organizational <span>Structure</span>',
+        org_sub: 'Executive leadership of ICE Corp driving creative ecosystem collaboration and digital technology innovation.',
+        org_tier_title: 'Executive Leadership',
+        org_tier_sub: 'Executive vision & technical direction of ICE Corp'
       }
     };
 
@@ -642,10 +751,30 @@
     ];
 
     const SLA_STEPS = [
-      { day: { id: 'HARI 01', en: 'DAY 01' }, text: { id: 'Verifikasi Form Kebutuhan, Setup Domain/Hosting & Inisialisasi Template', en: 'Form Verification, Domain/Hosting Setup & Industry Template Init' } },
-      { day: { id: 'HARI 02–03', en: 'DAY 02–03' }, text: { id: 'Kustomisasi UI, Input Konten Perusahaan & Integrasi Fitur Inti', en: 'UI Customization, Content Population & Core Integration Setup' } },
-      { day: { id: 'HARI 04', en: 'DAY 04' }, text: { id: 'Quality Assurance (Mobile, Kecepatan, SEO Dasar) & Preview Staging Klien', en: 'QA Testing (Mobile, Speed, SEO Basics) & Client Staging Preview' } },
-      { day: { id: 'HARI 05', en: 'DAY 05' }, text: { id: 'Revisi Final, Serah Terima Akses Admin & Peluncuran Go-Live', en: 'Final Revisions, Admin Credential Handover & Go-Live' } }
+      {
+        day: { id: 'HARI 01', en: 'DAY 01' },
+        title: { id: 'Verifikasi & Fondasi', en: 'Verify & Initialize' },
+        text: { id: 'Verifikasi Form Kebutuhan, Setup Domain/Hosting & Inisialisasi Template Industri', en: 'Form Verification, Domain/Hosting Setup & Industry Template Init' },
+        icon: '<svg class="icps-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>'
+      },
+      {
+        day: { id: 'HARI 02–03', en: 'DAY 02–03' },
+        title: { id: 'Desain & Konten Inti', en: 'Craft & Populate' },
+        text: { id: 'Kustomisasi UI, Input Konten Perusahaan & Integrasi Fitur Inti Bisnis', en: 'UI Customization, Content Population & Core Integration Setup' },
+        icon: '<svg class="icps-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>'
+      },
+      {
+        day: { id: 'HARI 04', en: 'DAY 04' },
+        title: { id: 'Standar QA & Staging', en: 'High-Standard QA' },
+        text: { id: 'Quality Assurance (Mobile, Kecepatan, SEO Dasar) & Preview Staging Klien', en: 'QA Testing (Mobile, Speed, SEO Basics) & Client Staging Preview' },
+        icon: '<svg class="icps-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>'
+      },
+      {
+        day: { id: 'HARI 05', en: 'DAY 05' },
+        title: { id: 'Serah Terima & Go-Live', en: 'Handover & Go-Live' },
+        text: { id: 'Revisi Final, Serah Terima Akses Admin & Peluncuran Resmi Go-Live', en: 'Final Revisions, Admin Credential Handover & Official Go-Live' },
+        icon: '<svg class="icps-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>'
+      }
     ];
 
     const FOUNDER_AWARDS = [
@@ -653,6 +782,63 @@
       { year: '2023', id: 'The Great Indonesia CEO Awards', en: 'The Great Indonesia CEO Awards' },
       { year: '2024', id: 'Top 100 CEO di Pakistan — Bali Summit', en: 'Top 100 CEO in Pakistan — Bali Summit' },
       { year: '2025', id: 'Apresiasi Kementerian Pertahanan RI', en: 'Appreciation Certificate — Ministry of Defense RI' }
+    ];
+
+    const ORG_STRUCTURE = [
+      {
+        id: 'atta-ul-karim',
+        tier: '01',
+        name: 'Atta Ul Karim',
+        role: { id: 'Founder', en: 'Founder' },
+        photo: 'assets/img/atta-ul-karim-founder.jpg',
+        photoAlt: {
+          id: 'Potret Founder ICE Corp — Atta Ul Karim',
+          en: 'Portrait of ICE Corp Founder — Atta Ul Karim'
+        },
+        bio: {
+          id: 'Inisiator ekosistem International Creatives Exchange (ICE) yang memimpin arah visi strategis, diplomasi budaya lintas negara, dan ekspansi kemitraan bisnis global.',
+          en: 'Initiator of the International Creatives Exchange (ICE) ecosystem leading strategic vision, cross-border cultural diplomacy, and global business partnerships.'
+        },
+        primaryLink: {
+          href: 'atta-ul-karim.html',
+          label: { id: 'Buka Profil', en: 'Open Profile' }
+        },
+        secondaryAction: {
+          label: { id: 'Kolaborasi', en: 'Collaborate' }
+        },
+        drawerOptions: [
+          { id: 'Undang Pembicara / Keynote', en: 'Keynote & Public Speaking' },
+          { id: 'Kemitraan Strategis & Institusional', en: 'Strategic & Institutional Partnership' },
+          { id: 'Permintaan Media & Press Kit', en: 'Press & Media Kit Request' }
+        ]
+      },
+      {
+        id: 'zaky-afrizal',
+        tier: '01',
+        name: 'Zaky Afrizal, C. DM',
+        role: { id: 'Chief Technical Officer', en: 'Chief Technical Officer' },
+        photo: 'assets/img/zaky-afrizal-cto.png',
+        photoAlt: {
+          id: 'Potret Chief Technical Officer ICE Corp — Zaky Afrizal, C. DM',
+          en: 'Portrait of ICE Corp Chief Technical Officer — Zaky Afrizal, C. DM'
+        },
+        bio: {
+          id: 'Memimpin arsitektur teknologi ICE Corp — mencakup pengembangan web & aplikasi 5 hari kerja, sistem ERP stok inventori, kasir iPOS, serta integrasi digital ekosistem.',
+          en: 'Leads ICE Corp technology architecture — overseeing 5-working-day web & app engineering, inventory ERP systems, iPOS retail solutions, and ecosystem integration.'
+        },
+        primaryLink: {
+          href: '#agency',
+          label: { id: 'Layanan Teknologi', en: 'Tech Solutions' }
+        },
+        secondaryAction: {
+          label: { id: 'Konsultasi Teknis', en: 'Tech Consultation' }
+        },
+        drawerOptions: [
+          { id: 'Konsultasi Arsitektur Web & Aplikasi', en: 'Web & App Architecture Consultation' },
+          { id: 'Demo Sistem ERP & iPOS', en: 'ERP & iPOS System Demo' },
+          { id: 'Integrasi Teknis & Kemitraan Dev', en: 'Technical Integration & Dev Partnership' }
+        ]
+      }
     ];
 
     let activeEcoFilter = 'all';
@@ -676,12 +862,14 @@
         if (HOME_I18N[lang][k]) el.textContent = HOME_I18N[lang][k];
       });
       document.getElementById('hero-headline-el').innerHTML = t('hero_headline_html');
+      document.getElementById('logo-strip-caption-el').innerHTML = t('logo_strip_html');
+      document.getElementById('org-heading').innerHTML = t('org_title_html');
 
       renderEcosystem();
       renderAgency();
       renderPricing();
       renderOnboardingForm();
-      renderFounderAwards();
+      renderOrgStructure();
     }
 
     function renderEcosystem() {
@@ -696,48 +884,44 @@
         ? ECOSYSTEM_ENTITIES
         : ECOSYSTEM_ENTITIES.filter(e => e.catKey === activeEcoFilter);
 
-      document.getElementById('eco-bento-grid').innerHTML = items.map(entity => `
-        <article class="bento-card ${activeEcoFilter === 'all' && entity.wide ? 'wide' : ''}">
-          <div>
-            <div class="card-top-meta">
-              <span class="card-index">${entity.index} / 08</span>
-              <span class="card-cat-tag">${entity.catLabel[lang]}</span>
-            </div>
-            <h3 class="card-title">${entity.name}</h3>
-            <p class="card-desc">${entity.desc[lang]}</p>
+      document.getElementById('eco-bento-grid').innerHTML = items.map(entity => {
+        const primaryHref = entity.links && entity.links.length ? entity.links[0].href : null;
+        const primaryActionHtml = primaryHref
+          ? `<a href="${primaryHref}" class="btn btn-pill-outline btn-sm">
+               <span>${t('more_btn')}<span class="sr-only"> — ${entity.name}</span></span>
+               <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+             </a>`
+          : `<button type="button" class="btn btn-pill-outline btn-sm" onclick="openEntityDrawer('${entity.id}', 0)">
+               <span>${t('more_btn')}<span class="sr-only"> — ${entity.name}</span></span>
+               <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+             </button>`;
 
-            <div class="browser-frame" style="margin-bottom: 14px;">
-              <div class="browser-bar">
-                <span class="browser-url">${entity.domain}</span>
-                <button type="button" class="browser-zoom-btn" onclick="ICECorp.openLightbox('${entity.screenshot}', '${entity.name} (${entity.domain})', '${entity.url}', '${entity.domain}')">Zoom</button>
+        return `
+          <article class="icps-card">
+            <div class="icps-card-panel">
+              <div>
+                <div class="icps-card-head">
+                  <h3 class="icps-card-title" style="margin-bottom: 0;">${entity.name}</h3>
+                  <span class="icps-card-badge">${entity.catLabel[lang]}</span>
+                </div>
+                <p class="icps-card-desc">${entity.desc[lang]}</p>
               </div>
-              <div class="browser-viewport" onclick="ICECorp.openLightbox('${entity.screenshot}', '${entity.name} (${entity.domain})', '${entity.url}', '${entity.domain}')">
-                <img src="${entity.screenshot}" alt="Preview ${entity.name} (${entity.domain})" decoding="async" />
-              </div>
-            </div>
-          </div>
 
-          <div class="card-footer">
-            <a href="${entity.url}" target="_blank" rel="noopener noreferrer" class="outbound-link">
-              <span>${t('visit_prefix')} ${entity.domain}</span>
-              <svg class="icon" viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg>
-            </a>
-            <div class="action-chips">
-              ${entity.links ? entity.links.map(lk => `
-                <a href="${lk.href}" class="action-chip">
-                  <span>${lk.label[lang]}</span>
-                  <svg class="icon" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+              <div class="icps-card-bottom">
+                ${primaryActionHtml}
+                <a href="${entity.url}" target="_blank" rel="noopener noreferrer" class="icps-domain-link">
+                  ${entity.domain} ↗
                 </a>
-              `).join('') : entity.drawerOptions.map((opt, idx) => `
-                <button type="button" class="action-chip" onclick="openEntityDrawer('${entity.id}', ${idx})">
-                  <span>${opt[lang]}</span>
-                  <svg class="icon" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                </button>
-              `).join('')}
+              </div>
             </div>
-          </div>
-        </article>
-      `).join('');
+
+            <div class="icps-card-media" onclick="ICECorp.openLightbox('${entity.screenshot}', '${entity.name} (${entity.domain})', '${entity.url}', '${entity.domain}')">
+              <img src="${entity.screenshot}" alt="Preview ${entity.name} (${entity.domain})" loading="lazy" decoding="async" />
+              <div class="icps-media-hover" aria-hidden="true"><span>${t('preview_hint')}</span></div>
+            </div>
+          </article>
+        `;
+      }).join('');
     }
 
     function setEcoFilter(filterId) { activeEcoFilter = filterId; renderEcosystem(); }
@@ -901,10 +1085,13 @@
       `).join('');
 
       document.getElementById('sla-steps').innerHTML = SLA_STEPS.map(s => `
-        <div class="sla-step">
-          <div class="sla-day">${s.day[lang]}</div>
-          <div class="sla-text">${s.text[lang]}</div>
-        </div>
+        <article class="icps-feature-card">
+          <div class="icps-feature-head">
+            ${s.icon}
+            <h3 class="icps-feature-title">${s.title[lang]}</h3>
+          </div>
+          <p class="icps-feature-copy">${s.text[lang]}</p>
+        </article>
       `).join('');
     }
 
@@ -990,8 +1177,8 @@
             <div class="form-field">
               <label class="form-label" for="ob-color">${t('lbl_color')}</label>
               <div class="color-picker-row">
-                <input type="color" id="ob-color" class="color-swatch-input" value="#296F7B" />
-                <span class="mono" style="font-size: 12px;" id="ob-color-hex">#296F7B</span>
+                <input type="color" id="ob-color" class="color-swatch-input" value="#C5A059" />
+                <span class="mono" style="font-size: 12px;" id="ob-color-hex">#C5A059</span>
               </div>
             </div>
           </div>
@@ -1095,14 +1282,47 @@
       renderOnboardingForm();
     }
 
-    function renderFounderAwards() {
+    function renderOrgStructure() {
       const lang = ICECorp.getLang();
-      document.getElementById('founder-awards-list').innerHTML = FOUNDER_AWARDS.map(a => `
-        <li>
-          <span class="award-year">${a.year}</span>
-          <span>${a[lang]}</span>
-        </li>
-      `).join('');
+      const gridEl = document.getElementById('org-structure-grid');
+      if (!gridEl) return;
+
+      gridEl.innerHTML = ORG_STRUCTURE.map(member => {
+        const ctaHtml = member.id === 'atta-ul-karim'
+          ? `<a href="${member.primaryLink.href}" class="org-btn-pill org-btn-outline">
+               <span>${member.primaryLink.label[lang]}<span class="sr-only"> — ${member.name}</span></span>
+               <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+             </a>`
+          : `<button type="button" class="org-btn-pill org-btn-outline" onclick="openOrgDrawer('${member.id}')">
+               <span>${member.secondaryAction.label[lang]}<span class="sr-only"> — ${member.name}</span></span>
+               <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+             </button>`;
+
+        return `
+          <article class="org-card org-card--lead">
+            <div class="org-portrait-frame">
+              <img src="${member.photo}" alt="${member.photoAlt[lang]}" width="148" height="185" decoding="async" />
+            </div>
+            <header>
+              <h4>${member.name}</h4>
+              <span class="org-role-pill">${member.role[lang]}</span>
+            </header>
+            <p>${member.bio[lang]}</p>
+            <footer>${ctaHtml}</footer>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openOrgDrawer(memberId) {
+      const lang = ICECorp.getLang();
+      const member = ORG_STRUCTURE.find(m => m.id === memberId);
+      if (!member) return;
+      ICECorp.openQuickDrawer({
+        eyebrow: `${member.role[lang].toUpperCase()} · ICE CORP`,
+        title: member.name,
+        options: member.drawerOptions
+      });
     }
 
     document.getElementById('founder-quick-btn').addEventListener('click', () => {
